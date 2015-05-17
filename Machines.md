@@ -25,7 +25,7 @@ Most machines can have item import/export automated. The colours of each GUI slo
 #####Reassembly Chamber
 #####Restoration Chamber
 #####Processing Chamber
-#####Analysing Chamber
+#####[Analysing Chamber](https://github.com/SonarSonic/Calculator/wiki/Analysing-Chamber)
 #####Storage Chamber
 #####Research Chamber
 
