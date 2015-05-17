@@ -1,4 +1,4 @@
-![](http://imgur.com/hfaRsHk)
+![](http://i.imgur.com/hfaRsHk.png)
 You dictate the power of this greenhouse as the speed at which it plants, grows and harvests depends on how long you want to make it! It can be anything from 1x2 to 64x2 growing blocks. 
 ![](http://i.imgur.com/EahDazb.png)
 **Step 1:** Make a row of Stable Stone 4x long into the ground and place one Flawless Greenhouse on the left and a Carbon Dioxide Generator on the right. 
