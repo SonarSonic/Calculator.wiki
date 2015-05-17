@@ -16,7 +16,7 @@ You dictate the power of this greenhouse as the speed at which it plants, grows 
 
 **Step 5:** Insert Energy into Greenhouse
 
-**Step 6:** The Carbon Dioxide Generator works in a similar way to the gas lanterns and can keep the greenhouses CO2 at 100%. Unlike the gas lanterns this block requires RF/EU. You will have to find a fuel that sustains your size greenhouse. However there is a new special type of fuel called the “Controlling Fuel”, this fuel manages its own burn time when in the Carbon Dioxide generator and keeps the Greenhouse at optimal level without using up burn time constantly. To create this fuel you will need to look into Circuit Extraction and more specifically the Precision Chamber to extract the circuits you need for the controlling fuel. 
+**Step 6:** The [Carbon Dioxide Generator](https://github.com/SonarSonic/Calculator/wiki/Carbon-Dioxide-Generator) then needs to be setup...
 
 **Step 7:** Place chests for the input and output like for the basic/advanced greenhouse, this time they must be placed on the end of each side.
 ![](http://i.imgur.com/FZkXTlY.png)
