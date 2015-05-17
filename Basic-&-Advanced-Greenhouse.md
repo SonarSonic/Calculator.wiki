@@ -1,4 +1,4 @@
-Multi-block crop growth environments with can Plant/Harvest/Grow plants.
+Multi-block crop growth environments which can Plant/Harvest/Grow plants.
 
 Require RF/EU for operation.
  
