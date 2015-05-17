@@ -18,6 +18,7 @@ A: They are not listed here cause there are too many. You need to install NEI by
 ### Q: What are the Mod Pack permissions?
 A: You are free to use the Mod as long as you tell me, so I can see where the Mod ends up.
 
-
+### Q: Can I do a Mod Spotlight?
+A: Yes! Send me a link and I'll put it on the home page!
 
 
