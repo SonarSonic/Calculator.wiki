@@ -7,9 +7,15 @@ Whoever said Calculators were boring?! Awesome Calculators, crazy items, mind-bl
 
 ##### Calculator has thousands of recipes which are all fully integrated with NEI so I will not be listing any here!
 
-### Contents
-* Instructions
-* FAQ
+### Instructions
+* [Calculators](https://github.com/SonarSonic/Calculator/wiki/Calculators)
+* [Modules](https://github.com/SonarSonic/Calculator/wiki/Modules)
+* [Machines](https://github.com/SonarSonic/Calculator/wiki/Machines)
+* [Circuits](https://github.com/SonarSonic/Calculator/wiki/Circuits)
+* [Tools](https://github.com/SonarSonic/Calculator/wiki/Tools)
+* [Trees](https://github.com/SonarSonic/Calculator/wiki/Trees)
+* [Special Items](https://github.com/SonarSonic/Calculator/wiki/Special-Items)
+* [Special Blocks](https://github.com/SonarSonic/Calculator/wiki/Special-Blocks)
 
 ### Mod Packs
 Feel free to use this in your Mod-Pack! Just let me know if you use the mod so I can see where it ends up!
