@@ -27,7 +27,7 @@ Most machines can have item import/export automated. The colours of each GUI slo
 #####[Processing Chamber](https://github.com/SonarSonic/Calculator/wiki/Processing-Chamber)
 #####[Analysing Chamber](https://github.com/SonarSonic/Calculator/wiki/Analysing-Chamber)
 #####[Storage Chamber](https://github.com/SonarSonic/Calculator/wiki/Storage-Chamber)
-#####Research Chamber
+#####[Research Chamber](https://github.com/SonarSonic/Calculator/wiki/Research-Chamber)
 
 ###Greenhouses
 #####[Basic & Advanced Greenhouse](https://github.com/SonarSonic/Calculator/wiki/Basic-&-Advanced-Greenhouse)
