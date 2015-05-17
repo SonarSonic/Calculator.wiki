@@ -1,3 +1,4 @@
+![](http://i.imgur.com/lBvkjEa.png)
 ###Usage
 A fixing station with 1 input slot and 1 output for the product once fixed.
 
