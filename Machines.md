@@ -13,11 +13,11 @@ Most machines can have item import/export automated. The colours of each GUI slo
 #####[Power Cube](https://github.com/SonarSonic/Calculator/wiki/Power-Cube)
 #####[Advanced Power Cube](https://github.com/SonarSonic/Calculator/wiki/Advanced-Power-Cube)
 #####[Reinforced Furnace](https://github.com/SonarSonic/Calculator/wiki/Reinforced-Furnace)
-#####Stone Seperator
-#####Algorithm Seperator
+#####Stone Separator
+#####Algorithm Separator
 #####Hunger Processor
 #####Health Processor
-#####Atomic Multiplier
+#####[Atomic Multiplier](https://github.com/SonarSonic/Calculator/wiki/Atomic-Multiplier)
 
 ###Circuit Extraction Machines
 #####Extraction Chamber
