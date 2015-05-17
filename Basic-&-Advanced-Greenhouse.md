@@ -22,7 +22,6 @@ Once built the greenhouse will blend in with its surroundings, but if you right 
 ####Setting up the Greenhouse
 ![](http://i.imgur.com/aflvmYE.png)
 Advanced/Basic Greenhouses build themselves; this requires energy and the build resources.
-![](http://i.imgur.com/uo4g6WT.png)
 To build them you must first create a large flat area with Dirt/Grass as the top layer then you must fill the resource slots with Logs, Planks, Glass and Stairs, this uses Ore Dictionary so almost any wood/glass from any mod will work.
 
 When you Shift-Click the greenhouse it will tell you of any problems with the build e.g. if any blocks are in the way of construction, if it has enough resources, if any blocks have been destroyed from the Greenhouse, if it has enough energy to build.
