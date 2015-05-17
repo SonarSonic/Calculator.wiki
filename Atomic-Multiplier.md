@@ -1,3 +1,4 @@
+![](http://i.imgur.com/ui3tHUh.png)
 ###Usage
 Used for quadrupling blocks/items.
 
