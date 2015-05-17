@@ -15,8 +15,8 @@ Most machines can have item import/export automated. The colours of each GUI slo
 #####[Reinforced Furnace](https://github.com/SonarSonic/Calculator/wiki/Reinforced-Furnace)
 #####[Stone Separator](https://github.com/SonarSonic/Calculator/wiki/Stone-Separator)
 #####[Algorithm Separator](https://github.com/SonarSonic/Calculator/wiki/Algorithm-Separator)
-#####Hunger Processor
-#####Health Processor
+#####[Hunger Processor](https://github.com/SonarSonic/Calculator/wiki/Hunger-Processor)
+#####[Health Processor](https://github.com/SonarSonic/Calculator/wiki/Health-Processor)
 #####[Atomic Multiplier](https://github.com/SonarSonic/Calculator/wiki/Atomic-Multiplier)
 
 ###Circuit Extraction Machines
