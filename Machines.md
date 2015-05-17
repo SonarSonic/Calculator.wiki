@@ -40,7 +40,7 @@ Most machines can have item import/export automated. The colours of each GUI slo
 #####Starch Extractor
 #####Redstone Extractor
 #####Glowstone Extractor
-#####Conductor Mast
+#####[Conductor Mast](https://github.com/SonarSonic/Calculator/wiki/Conductor-Mast)
 #####Transmitter
 #####Weather Station
 #####Calculator Locator
