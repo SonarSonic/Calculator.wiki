@@ -33,13 +33,13 @@ You will also need some input and output chests, this are required for operation
  
 ####Basic Greenhouse
 ![](http://i.imgur.com/uo4g6WT.png)
-Required Resources: Stairs x56, Log x18, Planks x30, Glassx14
+Required Resources: Stairs x56, Log x18, Planks x30, Glass x14
 
 Required Energy: 11800
 
 
 ####Advanced Greenhouse
 ![](http://i.imgur.com/z83ecBw.png)
-Required Resources: Stairs x183, Log x31, Planks x44, Glassx94
+Required Resources: Stairs x183, Log x31, Planks x44, Glass x94
 
 Required Energy: 35200
