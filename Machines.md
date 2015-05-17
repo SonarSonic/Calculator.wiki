@@ -44,3 +44,14 @@ Most machines can have item import/export automated. The colours of each GUI slo
 #####Flawless Greenhouse
 #####CO2 Generator
 
+###Redstone Flux Generators
+#####Hand Cranked Generator
+#####Starch Extractor
+#####Redstone Extractor
+#####Glowstone Extractor
+#####Conductor Mast
+#####Transmitter
+#####Weather Station
+#####Calculator Locator
+#####Calculator Plug
+
