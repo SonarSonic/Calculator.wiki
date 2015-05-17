@@ -1,10 +1,12 @@
-##Calculators
 
 ###Crafting Calculator
+Description: Portable crafting table that takes damage when you take the Crafting Result. It can do all recipes a normal crafting table can do and ones added by other mods.
 
 ###Basic Calculator
+Adds two items together and takes damage when you take the result. It has over 200 hidden recipes. It is required to reach the next stage.
 
 ###Scientific Calculator
+Adds two items together, has durability that can be restored with the Power Cube.
 
 ###Flawless Calculator
 This Calculator has 5 different modes which can be switched between by shift-clicking.
