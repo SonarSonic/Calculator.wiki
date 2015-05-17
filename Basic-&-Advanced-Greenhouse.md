@@ -40,7 +40,7 @@ Required Energy: 11800
 
 
 ####Advanced Greenhouse
-http://i.imgur.com/z83ecBw.png
+![](http://i.imgur.com/z83ecBw.png)
 Required Resources: Stairs x183, Log x31, Planks x44, Glassx94
 
 Required Energy: 35200
