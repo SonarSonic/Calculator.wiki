@@ -8,32 +8,31 @@ Most machines require energy to run you can use either RF or EU. They can be fil
 Most machines can have item import/export automated. The colours of each GUI slot refers to the side of the block which that slot can be accessed from. See the Wrench
 
 ###Standard Machines
-#####Atomic Calculator
-#####Dynamic Calculator
+#####[Atomic Calculator](https://github.com/SonarSonic/Calculator/wiki/Atomic-Calculator)
+#####[Dynamic Calculator](https://github.com/SonarSonic/Calculator/wiki/Dynamic-Calculator)
 #####[Power Cube](https://github.com/SonarSonic/Calculator/wiki/Power-Cube)
 #####[Advanced Power Cube](https://github.com/SonarSonic/Calculator/wiki/Advanced-Power-Cube)
 #####[Reinforced Furnace](https://github.com/SonarSonic/Calculator/wiki/Reinforced-Furnace)
-#####Stone Separator
-#####Algorithm Separator
+#####[Stone Separator](https://github.com/SonarSonic/Calculator/wiki/Stone-Separator)
+#####[Algorithm Separator](https://github.com/SonarSonic/Calculator/wiki/Algorithm-Separator)
 #####Hunger Processor
 #####Health Processor
 #####[Atomic Multiplier](https://github.com/SonarSonic/Calculator/wiki/Atomic-Multiplier)
 
 ###Circuit Extraction Machines
-#####Extraction Chamber
-#####Precision Chamber
-#####Reassembly Chamber
-#####Restoration Chamber
-#####Processing Chamber
+#####[Extraction Chamber](https://github.com/SonarSonic/Calculator/wiki/Extraction-Chamber)
+#####[Precision Chamber](https://github.com/SonarSonic/Calculator/wiki/Precision-Chamber)
+#####[Reassembly Chamber](https://github.com/SonarSonic/Calculator/wiki/Reassembly-Chamber)
+#####[Restoration Chamber](https://github.com/SonarSonic/Calculator/wiki/Restoration-Chamber)
+#####[Processing Chamber](https://github.com/SonarSonic/Calculator/wiki/Processing-Chamber)
 #####[Analysing Chamber](https://github.com/SonarSonic/Calculator/wiki/Analysing-Chamber)
-#####Storage Chamber
+#####[Storage Chamber](https://github.com/SonarSonic/Calculator/wiki/Storage-Chamber)
 #####Research Chamber
 
 ###Greenhouses
-#####Basic Greenhouse
-#####Advanced Greenhouse
-#####Flawless Greenhouse
-#####CO2 Generator
+#####[Basic & Advanced Greenhouse](https://github.com/SonarSonic/Calculator/wiki/Basic-&-Advanced-Greenhouse)
+#####[Flawless Greenhouse](https://github.com/SonarSonic/Calculator/wiki/Flawless-Greenhouse)
+#####[Carbon Dioxide Generator](https://github.com/SonarSonic/Calculator/wiki/Carbon-Dioxide-Generator)
 
 ###Redstone Flux Generators
 #####[Hand Cranked Generator](https://github.com/SonarSonic/Calculator/wiki/Hand-Cranked-Generator)
