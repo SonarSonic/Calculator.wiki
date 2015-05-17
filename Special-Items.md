@@ -1,5 +1,9 @@
 ##Items
 
+###Misc
+#####Small Stone
+#####Soil
+
 ###Grenades
 #####Baby Grenade
 #####Grenade
