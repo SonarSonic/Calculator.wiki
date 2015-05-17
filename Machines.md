@@ -37,9 +37,7 @@ Most machines can have item import/export automated. The colours of each GUI slo
 
 ###Redstone Flux Generators
 #####Hand Cranked Generator
-#####Starch Extractor
-#####Redstone Extractor
-#####Glowstone Extractor
+#####[Starch, Redstone & Glowstone Extractors](https://github.com/SonarSonic/Calculator/wiki/Starch,-Redstone-&-Glowstone-Extractors)
 #####[Conductor Mast](https://github.com/SonarSonic/Calculator/wiki/Conductor-Mast)
 #####[Transmitter](https://github.com/SonarSonic/Calculator/wiki/Transmitter)
 #####[Weather Station](https://github.com/SonarSonic/Calculator/wiki/Weather-Station)
