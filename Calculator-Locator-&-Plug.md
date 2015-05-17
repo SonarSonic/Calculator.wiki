@@ -3,6 +3,8 @@ For massive power generation!
 A multi-block structure that needs a specific pattern to work, the pattern involves 1 Calculator Locator, 8 Calculator Plugs and 26 Stable Stone. 
 ![](http://i.imgur.com/bEomI3I.png)
 
+When the Locator is operational it will turn from Red to Green.
+
 For power it uses the worlds own power, which can result in dangerous side effects. To avoid these side effects the Plugs need to contain stable circuits (look at the Circuit Extraction tab). 
 
 Energy can be extracted from the bottom of the Locator Itself
