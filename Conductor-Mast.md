@@ -14,7 +14,7 @@ The Mast has the ability to change the world from Day to Night and vice versa, t
 ###Lightning Farms
 ![](http://i.imgur.com/snua0km.png)
 You can increase the frequency and power of lightning strikes with the Transmitter and Weather Station.
-The Conductor mast only detects Weather Stations within a 20 block radius. It can only detect Transmitters within a 30 block radius.
+The Conductor mast only detects Weather Stations within a 10 block radius. It can only detect Transmitters within a 30 block radius.
 
 #####Tips for generating the most power...
 * Positioning doesn't matter to producing power but you want to be able to fit as many Weather Stations/Transmitters into the space as possible to increase production.
