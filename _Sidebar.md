@@ -2,6 +2,8 @@
 * [Home](https://github.com/SonarSonic/Calculator/wiki)
 * [FAQ](https://github.com/SonarSonic/Calculator/wiki/FAQ)
 * [Downloads](http://minecraft.curseforge.com/mc-mods/225104-calculator/files)
+* [Gallery](https://github.com/SonarSonic/Calculator/wiki/Gallery)
+
 
 ####Instructions
 * [Calculators](https://github.com/SonarSonic/Calculator/wiki/Calculators)
