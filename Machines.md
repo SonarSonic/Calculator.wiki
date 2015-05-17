@@ -40,6 +40,5 @@ Most machines can have item import/export automated. The colours of each GUI slo
 #####[Conductor Mast](https://github.com/SonarSonic/Calculator/wiki/Conductor-Mast)
 #####[Transmitter](https://github.com/SonarSonic/Calculator/wiki/Transmitter)
 #####[Weather Station](https://github.com/SonarSonic/Calculator/wiki/Weather-Station)
-#####Calculator Locator
-#####Calculator Plug
+#####[Calculator Locator & Plug](https://github.com/SonarSonic/Calculator/wiki/Calculator-Locator-&-Plug)
 
