@@ -22,3 +22,6 @@ The Conductor mast only detects Weather Stations within a 10 block radius. It ca
 * Transmitters can be used by multiple masts but Weather Stations can only be used by one at a time.
 
 #####Some more configurations...
+![](http://i.imgur.com/x8Ppuzf.png)
+![](http://i.imgur.com/J72MZHh.png)
+![](http://i.imgur.com/D734qEE.png)
