@@ -16,7 +16,31 @@
 
 Most machines can have item import/export automated. The colours of each GUI slot refers to the side of the block which that slot can be accessed from. See the Wrench
 
-### Circuit Extraction Machines
-####* Processing Chamber
-####* Reassembly Chamber
-####* Restoration Chamber
+###Standard Machines
+#####Atomic Calculator
+#####Dynamic Calculator
+#####Power Cube
+#####Advanced Power Cube
+#####Reinforced Furnace
+#####Stone Seperator
+#####Algorithm Seperator
+#####Hunger Processor
+#####Health Processor
+#####Atomic Multiplier
+
+###Circuit Extraction Machines
+#####Extraction Chamber
+#####Precision Chamber
+#####Reassembly Chamber
+#####Restoration Chamber
+#####Processing Chamber
+#####Analysing Chamber
+#####Storage Chamber
+#####Research Chamber
+
+###Greenhouses
+#####Basic Greenhouse
+#####Advanced Greenhouse
+#####Flawless Greenhouse
+#####CO2 Generator
+
