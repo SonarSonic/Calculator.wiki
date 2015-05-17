@@ -10,9 +10,9 @@ Most machines can have item import/export automated. The colours of each GUI slo
 ###Standard Machines
 #####Atomic Calculator
 #####Dynamic Calculator
-#####Power Cube
-#####Advanced Power Cube
-#####Reinforced Furnace
+#####[Power Cube](https://github.com/SonarSonic/Calculator/wiki/Power-Cube)
+#####[Advanced Power Cube](https://github.com/SonarSonic/Calculator/wiki/Advanced-Power-Cube)
+#####[Reinforced Furnace](https://github.com/SonarSonic/Calculator/wiki/Reinforced-Furnace)
 #####Stone Seperator
 #####Algorithm Seperator
 #####Hunger Processor
