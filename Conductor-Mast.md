@@ -17,7 +17,7 @@ You can increase the frequency and power of lightning strikes with the Transmitt
 The Conductor mast only detects Weather Stations within a 10 block radius. It can only detect Transmitters within a 30 block radius.
 
 #####Tips for generating the most power...
-* Positioning doesn't matter to producing power but you want to be able to fit as many Weather Stations/Transmitters into the space as possible to increase production.
+* Patterns don't alter the amount of power you produce but you want to be able to fit as many Weather Stations/Transmitters into the space as possible to increase production.
 * Using a combination of both Weather Stations and Transmitters produces the best results.
 * Transmitters can be used by multiple masts but Weather Stations can only be used by one at a time.
 
