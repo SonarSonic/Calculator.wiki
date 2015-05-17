@@ -15,3 +15,8 @@
 ##### Automation
 
 Most machines can have item import/export automated. The colours of each GUI slot refers to the side of the block which that slot can be accessed from. See the Wrench
+
+### Circuit Extraction Machines
+####* Processing Chamber
+####* Reassembly Chamber
+####* Restoration Chamber
