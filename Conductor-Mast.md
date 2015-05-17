@@ -2,7 +2,7 @@
 ![](http://i.imgur.com/RXx7ZfL.png)
 
 ###Usage
-Conducts lightning; this lightning energy can then convert to RF/EU when the block receives a Redstone signal. 
+Conducts lightning; this lightning energy can be exported as Redstone Flux. 
 The lightning energy can also be used to turn a Fire Diamond into an Electric Diamond within the Conductor Mast;
 
 Lightning strikes occur about once every 2 minutes; the mast will tell you the Wait Time until the next strike. However, if the Mast doesn’t know it will give you a random message instead.
@@ -11,3 +11,12 @@ Lightning strikes occur about once every 2 minutes; the mast will tell you the W
 
 ###Lightning Farms
 ![](http://i.imgur.com/snua0km.png)
+You can increase the frequency and power of lightning strikes with the Transmitter and Weather Station.
+The Conductor mast only detects Weather Stations within a 20 block radius. It can only detect Transmitters within a 30 block radius.
+
+#####Tips for generating the most power...
+* Positioning doesn't matter to producing power but you want to be able to fit as many Weather Stations/Transmitters into the space as possible to increase production.
+* Using a combination of both Weather Stations and Transmitters produces the best results.
+* Transmitters can be used by multiple masts but Weather Stations can only be used by one at a time.
+
+#####Some more configurations...
