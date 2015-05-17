@@ -1,5 +1,3 @@
-##Special Blocks
-
 ###Misc
 #####Stable Stone
 #####Purified Obsidian
@@ -8,4 +6,6 @@
 #####Scarecrow
 #####Gas Lantern
 #####Basic Lantern
-#####
+
+###Decorative
+![](http://i.imgur.com/PSZ9DWW.png)
