@@ -7,6 +7,8 @@ The lightning energy can also be used to turn a Fire Diamond into an Electric Di
 
 Lightning strikes occur about once every 2 minutes; the mast will tell you the Wait Time until the next strike. However, if the Mast doesn’t know it will give you a random message instead.
 
+The Mast has the ability to change the world from Day to Night and vice versa, this requires 10000 LE
+
 **Only exports power at the bottom**
 
 ###Lightning Farms
