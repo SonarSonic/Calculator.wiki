@@ -5,7 +5,9 @@
 Connected Block
 
 Used in [Calculator Locator](https://github.com/SonarSonic/Calculator/wiki/Calculator-Locator-&-Plug)
+
 Used with [Flawless Calculator](https://github.com/SonarSonic/Calculator/wiki/Calculators#flawless-calculator)
+
 Used in [Flawless Greenhouse](https://github.com/SonarSonic/Calculator/wiki/Flawless-Greenhouse)
 #####Purified Obsidian
 ![](http://i.imgur.com/ayHRtGs.png)
@@ -25,8 +27,12 @@ Accelerates the Growth of Crops within a 3 block radius (maximum seen above)
 And looks awesome!
 #####Gas Lantern
 ![](http://i.imgur.com/bpZ4716.png)
+
+Used in [Basic & Advanced Greenhouses](https://github.com/SonarSonic/Calculator/wiki/Basic-&-Advanced-Greenhouse)
 #####Basic Lantern
 ![](http://i.imgur.com/Y2Pa4XJ.png)
+
+The Calculator equivalent of a Torch!
 
 ###Decorative
 ![](http://i.imgur.com/PSZ9DWW.png)
