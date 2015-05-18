@@ -30,10 +30,10 @@ They have no use other than to get Clean/Fixed Circuits.
 #####Circuits
 Circuits have the ability to store 4 things.
 
-**Energy: ** Circuits can contain anything from 0 to 100000 RF. Can only be removed by an [Analysing Chamber](https://github.com/SonarSonic/Calculator/wiki/Analysing-Chamber).
+**Energy:**  Circuits can contain anything from 0 to 100000 RF. Can only be removed by an [Analysing Chamber](https://github.com/SonarSonic/Calculator/wiki/Analysing-Chamber).
 
-**Items: ** Circuits can contain anything from 0 to 6 items. Diamonds/Emeralds/Nether Stars are among the many things which can be found in circuits. They can only be removed by an [Analysing Chamber](https://github.com/SonarSonic/Calculator/wiki/Analysing-Chamber)
+**Items:** Circuits can contain anything from 0 to 6 items. Diamonds/Emeralds/Nether Stars are among the many things which can be found in circuits. They can only be removed by an [Analysing Chamber](https://github.com/SonarSonic/Calculator/wiki/Analysing-Chamber)
 
-**Recipes: ** Some circuits contain hidden recipes for use with the [Calculator](https://github.com/SonarSonic/Calculator/wiki/Calculators#basic-calculator). These can be extracted with the [Research Chamber](https://github.com/SonarSonic/Calculator/wiki/Research-Chamber)
+**Recipes:**  Some circuits contain hidden recipes for use with the [Calculator](https://github.com/SonarSonic/Calculator/wiki/Calculators#basic-calculator). These can be extracted with the [Research Chamber](https://github.com/SonarSonic/Calculator/wiki/Research-Chamber)
 
 
