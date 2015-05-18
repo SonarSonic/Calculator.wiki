@@ -1,4 +1,5 @@
 ![](http://i.imgur.com/4FxQ0gs.png)
+None of the Calculator trees occur naturally, they can only be made.
 
 ###Amethyst
 ![](http://i.imgur.com/fRn16JA.png)
