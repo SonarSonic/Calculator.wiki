@@ -13,7 +13,7 @@ Stores Health Points, upon shift right click it will use its stored points to re
 
 You can refill the module in two ways.
 
-One is by clicking the leaves or logs of an[https://github.com/SonarSonic/Calculator/wiki/Trees#tanzanite](Tanzanite Tree).
+One is by clicking the leaves or logs of an [Tanzanite Tree](https://github.com/SonarSonic/Calculator/wiki/Trees#tanzanite)
 
 Or by using the [Health Processor](https://github.com/SonarSonic/Calculator/wiki/Health-Processor)
 
