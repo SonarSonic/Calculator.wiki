@@ -1,5 +1,3 @@
-##Tools
-
 ## Standard Tools
 ![](http://i.imgur.com/0E1EhCy.png)
 
