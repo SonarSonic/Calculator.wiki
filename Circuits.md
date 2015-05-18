@@ -1,5 +1,3 @@
-##Circuits
-
 ###Upgrades
 #####Speed Upgrades
 <img src="http://i.imgur.com/8gRSWAs.png" width="300px" height="300px" />
