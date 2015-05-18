@@ -1,18 +1,18 @@
 
 ###Crafting Calculator
-![320x320](http://i.imgur.com/AQHp6iF.png)
+![](http://i.imgur.com/AQHp6iF.png =100x100)
 Description: Portable crafting table that takes damage when you take the Crafting Result. It can do all recipes a normal crafting table can do and ones added by other mods.
 
 ###Basic Calculator
-![](http://i.imgur.com/SwV102w.png)
+![](http://i.imgur.com/SwV102w.png =100x100)
 Adds two items together and takes damage when you take the result. It has over 200 hidden recipes. It is required to reach the next stage.
 
 ###Scientific Calculator
-![](http://i.imgur.com/SeRjHPp.png)
+![](http://i.imgur.com/SeRjHPp.png =100x100)
 Adds two items together, has durability that can be restored with the Power Cube.
 
 ###Flawless Calculator
-![](http://i.imgur.com/y8V89e1.png)
+![](http://i.imgur.com/y8V89e1.png =100x100)
 This Calculator has 5 different modes which can be switched between by shift-clicking.
 
 **Mode 1 – Flawless Crafting** – Combines 4 Items, doesn’t require power.
