@@ -1,6 +1,7 @@
 
 ###Crafting Calculator
-![](http://i.imgur.com/AQHp6iF.png Width=100, Height=100)
+![](http://i.imgur.com/AQHp6iF.png)
+<img src="http://i.imgur.com/AQHp6iF.png" width="200px" height="200px" />
 Description: Portable crafting table that takes damage when you take the Crafting Result. It can do all recipes a normal crafting table can do and ones added by other mods.
 
 ###Basic Calculator
