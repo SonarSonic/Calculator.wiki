@@ -17,3 +17,5 @@ Calculus also discovered he could use this unknown power to combine materials fr
 **The Calculator Locator**
 
 Towards the end of his life he started to work on the [Calculator Locator](https://github.com/SonarSonic/Calculator/wiki/Calculator-Locator-&-Plug), a machine so insanely powerful it had the ability to destroy the entire world. However, Calculus wasn't interested in destruction. Instead he used this power to immortalise himself. As far as we know, Calculus still lives to this day.
+
+![](http://i.imgur.com/LkZacZM.jpg)
