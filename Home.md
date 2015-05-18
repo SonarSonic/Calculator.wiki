@@ -7,6 +7,12 @@ Whoever said Calculators were boring?! Awesome Calculators, crazy items, mind-bl
 
 ##### Calculator has thousands of recipes which are all fully integrated with NEI so I will not be listing any here!
 
+###Main
+* [Home](https://github.com/SonarSonic/Calculator/wiki)
+* [FAQ](https://github.com/SonarSonic/Calculator/wiki/FAQ)
+* [Downloads](http://minecraft.curseforge.com/mc-mods/225104-calculator/files)
+* [World Theory](https://github.com/SonarSonic/Calculator/wiki/World-Theory)
+
 ### Instructions
 * [Calculators](https://github.com/SonarSonic/Calculator/wiki/Calculators)
 * [Modules](https://github.com/SonarSonic/Calculator/wiki/Modules)
