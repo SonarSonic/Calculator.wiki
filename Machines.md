@@ -1,4 +1,3 @@
-### Machines
 #### Here are the basics your going to need when using Calculator Machines...
 
 ##### Energy
