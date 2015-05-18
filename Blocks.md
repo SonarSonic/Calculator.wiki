@@ -3,6 +3,7 @@
 #####Purified Obsidian
 
 #####Flawless Glass
+See the [Flawless Greenhouse](https://github.com/SonarSonic/Calculator/wiki/Flawless-Greenhouse)
 #####Crank Handle
 See the [Hand Cranked Generator](https://github.com/SonarSonic/Calculator/wiki/Hand-Cranked-Generator)
 #####Scarecrow
