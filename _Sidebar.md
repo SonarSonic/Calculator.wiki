@@ -18,7 +18,7 @@
 
 ####Standard Machines
 * [Atomic Calculator](https://github.com/SonarSonic/Calculator/wiki/Atomic-Calculator)
-* Dynamic Calculator](https://github.com/SonarSonic/Calculator/wiki/Dynamic-Calculator)
+* [Dynamic Calculator](https://github.com/SonarSonic/Calculator/wiki/Dynamic-Calculator)
 * [Power Cube](https://github.com/SonarSonic/Calculator/wiki/Power-Cube)
 * [Advanced Power Cube](https://github.com/SonarSonic/Calculator/wiki/Advanced-Power-Cube)
 * [Reinforced Furnace](https://github.com/SonarSonic/Calculator/wiki/Reinforced-Furnace)
