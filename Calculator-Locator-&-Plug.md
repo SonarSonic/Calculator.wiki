@@ -5,7 +5,7 @@ A multi-block structure that needs a specific pattern to work, the pattern invol
 
 When the Locator is operational it will turn from Red to Green.
 
-For power it uses the worlds own power, which can result in dangerous side effects. To avoid these side effects the Plugs need to contain stable circuits (look at the Circuit Extraction tab). 
+For power it uses the world's own power, which can result in dangerous side effects. To avoid these side effects the Plugs need to contain stable circuits (look at the Circuit Extraction tab). 
 
 Energy can be extracted from the bottom of the Locator Itself
 
