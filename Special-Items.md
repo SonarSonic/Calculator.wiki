@@ -1,5 +1,3 @@
-##Items
-
 ###Misc
 #####Small Stone
 #####Soil
