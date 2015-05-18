@@ -34,3 +34,5 @@ This Calculator has 5 different modes which can be switched between by shift-cli
 
 ###Info Calculator
 Requires NEI. This Calculator allows you to see a brief summary of all the blocks/items in the mod, it organises all of them into categories to allow you to browse through the different parts of the mod.
+
+<img src="http://i.imgur.com/R4rBLug.png" width="300px" height="300px" />
