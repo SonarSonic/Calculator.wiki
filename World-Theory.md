@@ -1,0 +1,10 @@
+Two thousand years ago, not actually that far away, in fact right here. One man unearthed a strange circuit in his Garden, his name was Lucius Calculus. Technology at the time was non existent and he was incredible puzzled. After cleaning the artefact he noticed it's strange properties, he found that upon touching some parts he received a shock later to be known as the Electric Shock.
+
+After many years of searching for circuits across the Overworld Calculus managed to find 14 distinct types of circuit. He researched each one diligently and recorded each ones individual properties. Upon collating his finding he coined 'World Theory'.
+
+**World Theory**
+The simple truth that entire world is a Machine. Created as an experiment by another race. The world is also an endless Power Supply waited to be harnessed. However, its true power is unknown but the worlds power can only be maintained when it is stabilised otherwise the core of the world would malfunction causing some very strange side effects.
+
+Calculus also discovered he could use this unknown power to combine materials from the World to create more advanced tools and machines. He later designed a device to help with the process the Calculator.
+
+Towards the end of his life he started to work on the Calculator Locator, a machine so insanely powerful it had the ability to destroy the entire world. However, Calculus wasn't interested in destruction. Instead he used this power to become immortal and he survives to this very day.
