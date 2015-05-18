@@ -9,7 +9,7 @@ After many years of searching for circuits across the Overworld Calculus managed
 
 The simple truth that entire world is a Machine. Created as an experiment by another race. The world is also an endless power supply waited to be harnessed. However, its true power is unknown. To use this power it must first be stabilised otherwise the core of the world would malfunction, causing some very strange dangerous effects.
 
-**The First Calculator**
+**The End Sword**
 
 Calculus also discovered he could use this unknown power to combine materials from the World to create more advanced tools and machines. He later designed a device to help with the process the [Calculator](https://github.com/SonarSonic/Calculator/wiki/Calculators#basic-calculator). Through continuous development of his Calculator he became capable of creating the 'End Sword'
 ![](http://i.imgur.com/q35Senz.png)
