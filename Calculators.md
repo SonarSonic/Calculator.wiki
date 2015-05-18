@@ -1,4 +1,4 @@
-
+Calculators require energy to function. They can be charged in the [Power Cube](https://github.com/SonarSonic/Calculator/wiki/Power-Cube)
 ###Crafting Calculator
 Portable crafting table that takes damage when you take the Crafting Result. It can do all recipes a normal crafting table can do and ones added by other mods.
 
