@@ -13,4 +13,4 @@
 * [Tools](https://github.com/SonarSonic/Calculator/wiki/Tools)
 * [Trees](https://github.com/SonarSonic/Calculator/wiki/Trees)
 * [Special Items](https://github.com/SonarSonic/Calculator/wiki/Special-Items)
-* [Special Blocks](https://github.com/SonarSonic/Calculator/wiki/Special-Blocks)
+* [Blocks](https://github.com/SonarSonic/Calculator/wiki/Blocks)
