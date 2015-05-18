@@ -9,7 +9,7 @@
 #####Gas Lantern
 ![](http://i.imgur.com/bpZ4716.png)
 #####Basic Lantern
-http://i.imgur.com/Y2Pa4XJ.png
+![](http://i.imgur.com/Y2Pa4XJ.png)
 
 ###Decorative
 ![](http://i.imgur.com/PSZ9DWW.png)
