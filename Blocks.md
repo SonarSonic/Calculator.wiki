@@ -1,4 +1,3 @@
-###Misc
 #####Stable Stone
 ![](http://i.imgur.com/ZA1Ec3Z.png)
 
