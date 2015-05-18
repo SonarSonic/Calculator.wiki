@@ -4,6 +4,7 @@
 
 #####Flawless Glass
 #####Crank Handle
+See the [Hand Cranked Generator](https://github.com/SonarSonic/Calculator/wiki/Hand-Cranked-Generator)
 #####Scarecrow
 ![](http://i.imgur.com/WnjN1wx.png)
 ![](http://i.imgur.com/tDCIF5g.png)
