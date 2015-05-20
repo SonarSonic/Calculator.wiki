@@ -5,6 +5,7 @@
 * [World Theory](https://github.com/SonarSonic/Calculator/wiki/World-Theory)
 * [Screenshots](https://github.com/SonarSonic/Calculator/wiki/Screenshots)
 * [Changelog](https://github.com/SonarSonic/Calculator/wiki/Changelog)
+* [Integration and APIs](https://github.com/SonarSonic/Calculator/wiki/Integration-and-APIs)
 
 
 ####Main
