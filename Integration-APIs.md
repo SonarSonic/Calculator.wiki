@@ -1,4 +1,5 @@
 ###Not Enough Items
+Every recipe in the mod is integrated with NEI
 ![](http://i.imgur.com/7PQF7AV.png)
 
 ####Calculator Information
