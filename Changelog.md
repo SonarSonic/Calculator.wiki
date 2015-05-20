@@ -1,3 +1,18 @@
+####Version 1.6.9
+NEW RESEARCH SYSTEM
+NEW MODELS FOR TOOLS!!!
+Added Research Chamber
+Added Weather Station, Transmitter
+Added Reinforced Dirt and Stone Bricks
+Added Chinese Language File
+Fixed Health and Hunger Modules
+Fixed Wrong Recipes in Calculator
+Fixed Hand Cranked Generator Crash
+Fixed Progress Bar Glitch on Servers
+Small Stone and Soil can now be thrown - Stone Damages, Soil gives player blindness.
+Grenades and Small Stone/Soil fire from a dispenser
+Some minor bug fixes
+
 ####Version 1.6.8
 -Fixed moving stacks glitches in Calculators
 
