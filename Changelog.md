@@ -1,0 +1,239 @@
+####Version 1.6.8
+-Fixed moving stacks glitches in Calculators
+
+-All Calculators now store the items that are being crafted.
+
+-Added Storage Module (a portable double sized chest)
+
+-Atomic Multiplier blacklist in configuration files.
+
+-Properly added animated textures to all base machines.
+
+-Void Module and Storage Chamber now have recipes!
+
+-Greenhouse compatibility for loads of mods, including speeding up growth for crops in Magical Crops!
+
+-More recipes in all the Calculators!
+
+####Version 1.6.7
+-Added Storage Chamber (for storing circuits which have been analysed in Analysing Chamber)
+
+-Added Void Module (Automatically destroys useless items from Analysing Chamber)
+
+-Fixed Circuit Extraction systems.
+
+-You can now add more Energy and Speed Modules
+
+-When you destroy blocks their energy, points etc will be saved.
+
+-Fixed NEI Filter glitch
+
+####Version 1.6.6
+-Properly fixed server crash on Right Clicking Calculators.
+
+-Fixed weird ID glitches on products of Analysing Chamber
+
+-Fixed Circuits not containing any items/energy or having stability.
+
+####Version 1.6.5
+-Fixed server crashes on right clicking all Calculators
+
+-Calculator Locator beam now stops when it hits a solid block.
+
+####Version 1.6.4
+-Fixed Flawless Calculator crash on open.
+
+-Fixed placement of percentage bars on Flawless Greenhouse
+
+-Fixed Nutrition Module spamming.
+
+####Version 1.6.3
+-Locator now has a massive beam effect.
+
+-Plug and Locator have changing textures.
+
+-NEI integration for Analysing Chamber and Health Processor.
+
+-Safety feature with Grenades of Flawless Calculators. 
+
+-Attempted fix at the reported stack moving glitch in calculators 
+
+####Version 1.6.2
+-HOT FIX - Scientific Calculator Recipes not working
+
+####Version 1.6.1
+-Crash on start up (for servers) Conductor Mast
+
+-Greenhouse Crashes
+
+####Version 1.6.0
+-Changed loads of Block Textures
+
+-Changed some item textures.
+
+-All GUI Textures Changed.
+
+-Lantern collides properly
+
+-Added Reinforced Furnace
+
+-Cleaned up WAILA Integration
+
+####Version 1.5.99
+
+-HOT FIX - Remaining IC2 issues found and fixed, fingers crossed.
+
+####Version 1.5.9
+-Blocks not exporting
+
+-Starch Extractor Crash
+
+-Lag Reduction
+
+-Added Tool Tips
+
+-Fixed IC2 Related Crashes
+
+-Fixed Hand Crank Crashes
+
+-Updated upgrade mechanics
+
+-Redone all Machine Operation (Smoother progress bars)
+
+####Version 1.5.8
+-Fixed all known bugs with Industrial Craft integration, please tell if there are any left.
+
+####Version 1.5.7
+-Crashing without IC2 Installed
+
+####Version 1.5.6
+-Generators use EU
+
+-Machines use EU
+
+-Items use EU 
+
+-Added Advanced Power Cube
+
+####Version 1.5.5b
+-Deleted - Due to major bug
+
+####Version 1.5.4b
+-Fixed Calculator Locator Crash
+
+-Fixed Hand-Cranked Generator Crash
+
+-Fixed the chance of bone meal crashes
+
+####Version 1.5.3b
+
+-Added WAILA Compatibility
+
+-Added Basic/Advanced/Flawless Greenhouse
+
+-Added Lantern/Gas Lantern
+
+-Added Carbon Dioxide Generator
+
+-Added Controlled Fuel, Coal Dust
+
+-Added Fiddledew Fruit, Prunae Seeds
+
+-Added Scarecrow
+
+-Added Stairs for Woods
+
+-Destroying machines with a wrench saves their stored RF
+
+-Fixed Conductor Mast Wait Time Bugs
+
+-Crafting Calculator NEI shift click.
+
+-Shift clicks added for other Calculators
+
+-Pear Sapling Recipe Fixed
+
+####Version 1.5.2
+-Major crash with Extraction Chamber on right click (on servers only)
+
+-Some other minor bug fixes
+
+-Added Precision Chamber (for those wanting speed/energy circuits)
+
+-Lag Reduction
+
+####Version 1.5.1
+-Locator Module crashes game when right clicked.
+
+-Flawless Calculator crashes server when used with Stable Stone.
+
+-Some machines crashing when opened (I need to be told if this is still happening as I can't make it crash at all myself. However I have changed what I believed to be the problem.)
+
+-Calculator Plug not updating with Circuits.
+
+-Purified Coal - incorrect recipe.
+
+-Phantom Circuits ("Broken Circuits") from Extraction Chamber.
+
+-Atomic Multiplier saying "Idle" whilst being "Active".
+
+-Atomic Multiplier Energy Bar glitch.
+
+-Atomic Multiplier progress bar in the wrong place.
+
+-Health Module incompatibility with Tinkers Construct.
+
+-Redstone flux coming up as negative in some machines.
+
+-Atomic Multiplier being SUPER OVER-POWERED
+
+-Configuration of Extractors
+
+-Recipes in Info Calculator glitch
+
+####Version 1.5
+-Added Info Calculator
+
+-Added Conductor Mast
+
+-Added Atomic Multiplier
+
+-Added Redstone, Glowstone Extractors
+
+-Significantly Reduced Lag
+
+-Lots and Lots of Bug Fixes
+
+####Version 1.4
+-Added Energy and Speed Upgrades for machines (Right click the machine you want to add it to. When the block is broken they will drop.)
+
+-Fixed Algorithm Separator wrong recipe.
+
+-Fixed Starch Extractor not visually connecting
+
+-Fixed other bugs
+
+####Version 1.3
+-All important Blocks/Items have usage info on NEI (Press U on items/blocks to see their use!)
+
+-Calculators can be used in Creative mode without power
+
+-Starch Extractor NEI Support
+
+-Starch Extractor & Hand Cranked Generator can send power any direction (one at a time)
+
+-Hand Cranked Generator Recipe Changed
+
+-Added Baby Grenade (Grenade Recipe Changed)
+
+-Fixed Calculator Plug Container Glitch
+
+####Version 1.2
+-Fixes All Known Bugs
+
+-Changes Calculator Locator GUI
+
+-Adds Particle Effects to the Machines.
+
+####Version 1.1/1.0
+-Unknown/Unreleased
