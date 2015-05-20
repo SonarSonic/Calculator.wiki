@@ -3,8 +3,9 @@
 #####Soil
 
 ###Grenades
-#####Baby Grenade
-#####Grenade
+![](http://i.imgur.com/vPpeP2q.png)
+#####Baby Grenade & Grenade 
+Be careful right click throws them!
 
 ###Fuels
 #####Coal Dust
@@ -14,24 +15,11 @@
 #####Controlled Fuel
 
 ###Ingots
-#####Redstone Ingot
-#####Reinforced Iron Ingot
-#####Enriched Gold Ingot
+![](http://i.imgur.com/E7LdRNY.png)
 
 ###Gems
-#####Weakened Diamond
-#####Flawless Diamond
-#####Fire Diamond
-#####Electric Diamond
-#####End Diamond
-#####Small Amethyst
-#####Large Amethyst
-#####Amethyst Shard
-#####Small Tanzanite
-#####Large Tanzanite
-#####Tanzanite Shard
+![](http://imgur.com/0JHQsmt,vPpeP2q,E7LdRNY,WsfjZX5#0)
 
 ###Food
-#####Pear
-#####Rotten Pear
-#####Fiddledew Fruit
+![](http://i.imgur.com/WsfjZX5.png)
+
