@@ -18,7 +18,7 @@ Be careful right click throws them!
 ![](http://i.imgur.com/E7LdRNY.png)
 
 ###Gems
-![](http://imgur.com/0JHQsmt,vPpeP2q,E7LdRNY,WsfjZX5#0)
+![](http://i.imgur.com/0JHQsmt.png)
 
 ###Food
 ![](http://i.imgur.com/WsfjZX5.png)
