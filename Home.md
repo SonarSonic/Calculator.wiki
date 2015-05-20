@@ -10,6 +10,9 @@ Whoever said Calculators were boring?! Awesome Calculators, crazy items, mind-bl
 * [FAQ](https://github.com/SonarSonic/Calculator/wiki/FAQ)
 * [Downloads](http://minecraft.curseforge.com/mc-mods/225104-calculator/files)
 * [World Theory](https://github.com/SonarSonic/Calculator/wiki/World-Theory)
+* [Screenshots](https://github.com/SonarSonic/Calculator/wiki/Screenshots)
+* [Changelog](https://github.com/SonarSonic/Calculator/wiki/Changelog)
+* [Integration and APIs](https://github.com/SonarSonic/Calculator/wiki/Integration-and-APIs)
 
 ### Instructions
 * [Calculators](https://github.com/SonarSonic/Calculator/wiki/Calculators)
