@@ -1,3 +1,57 @@
+####Version 1.7.3
+Loads of bug fixes. Special thanks to "DrWhoCares" for pointing so many out.
+
+Some remain unfixed but all major bugs have been fixed.
+
+ 
+
+-Crash when looking up recipes for Atomic Multiplier
+
+-Crash when looking up recipes in Atomic Calculator
+
+-Conductor Mast not has input and output sides.
+
+-Atomic Multiplier shows Active/Idle properly.
+
+-Greenhouses don't have flickering Gas Level Bars
+
+-Greenhouses now add harvests crops directly to their inventories (if they can be planted again)
+
+-Greenhouses now only allow items to be input into the planting slots.
+
+-Greenhouses - Now require a single chest directly in front of them for operation.
+
+-Conductor Mast - Produces Energy, updates progress bar.
+
+-All machines, energy updates as it is added.
+
+-Transmitter/Weather Station work properly with WAILA.
+
+-Config file added to disable Blocks/Items
+
+-Storage Chamber - Completely Fixed
+
+-Dynamic Flawless Crafting is operational again.
+
+-Recipe for Diamond Sapling fixed.
+
+-Small Stone and Soil information swapped
+
+-Machines show the input/output side.
+
+-End Diamonds now stack to 16 items like Ender Pearls.
+
+####Version 1.7.2
+Removed
+####Version 1.7.1
+Removed
+####Version 1.7.0
+Added config for Data Watcher to avoid ID conflicts.
+
+Major fixes to some containers.
+
+Other minor bugs
+
 ####Version 1.6.9
 -NEW RESEARCH SYSTEM
 
