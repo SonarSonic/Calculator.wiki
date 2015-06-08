@@ -6,6 +6,7 @@ Obtained by putting Lapis into a Algorithm Separator. A Lapis block will give a 
 
 ###Weakened Diamond
 Obtained by putting a Diamond and Reinforced Iron Ingot into a Scientific Calculator (Yields: 4 Weakened Diamonds), or by putting a Diamond into an Algorithm Separator. Used in making Weakened Diamond Tools, which have the same stats as Diamond Tools, but 1400 durability compared to Diamond's 1561 (Weakened Diamonds are significantly easier to obtain as one Diamond becomes four).
+
 Also used in making several machines starting with the Extraction Chamber. The other machines are Restoration Chamber, Reassembly Chamber, Precision Chamber, Analyzing Chamber, and Advanced Greenhouse. Weakened Diamonds can also be made into Weakened Diamond Blocks.
 
 ###Flawless Diamond
