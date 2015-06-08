@@ -17,7 +17,7 @@ Be careful right click throws them!
 ###Ingots
 ![](http://i.imgur.com/E7LdRNY.png)
 
-###Gems
+###[Gems](https://github.com/SonarSonic/Calculator/wiki/Gems)
 ![](http://i.imgur.com/0JHQsmt.png)
 
 ###Food
