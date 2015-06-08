@@ -1,7 +1,10 @@
 ###Misc
 #####Small Stone
+Obtained by: Byproduct of Extraction Chamber (Stone blocks), Algorithm Separator (Redstone, Gold Ore, Iron Ore), and Precision Chamber (Stone blocks including Clay, Gravel, Obsidian, and Nether Brick).
+Used in: Can be thrown to damage entities (Two hearts), or used on Dirt to create Gravel (As of 1.7.3, not working).
 #####Soil
-
+Byproduct of Extraction Chamber (Dirt), and Precision Chamber (Redstone, Lapis, Soulsand, Sandstone, Dirt and Reinforced Dirt).
+Used in: Can be thrown to blind entities, or used on Dirt to create Farmland (As of 1.7.3, not working).
 ###Grenades
 ![](http://i.imgur.com/vPpeP2q.png)
 #####Baby Grenade & Grenade 
