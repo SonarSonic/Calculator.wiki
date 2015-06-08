@@ -29,7 +29,7 @@ Burn Time: 80,000.
 Obtained by: Combining two Enriched Coal and two Circuits (Circuits obtained by putting Cobblestone in an Extraction Chamber then Reassembled in a Reassembly Chamber) in a Flawless Calculator.
 Used in: Carbon Dioxide Generators for Flawless Greenhouses.
 
-###Ingots
+###[Ingots](https://github.com/SonarSonic/Calculator/wiki/Ingots)
 ![](http://i.imgur.com/E7LdRNY.png)
 
 ###[Gems](https://github.com/SonarSonic/Calculator/wiki/Gems)
