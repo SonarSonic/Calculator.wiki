@@ -1,3 +1,4 @@
 ![](http://i.imgur.com/OB5d38G.png)
 ###Usage
-Adds 3 Items together and has no durability, it isn’t portable but doesn’t require power.
+The third tier of calculators used to create items such as Flawless Diamonds,  Fire Diamonds, Tanzanite Saplings, and more.
+Adds three items together, is not portable, and doesn't require power.
