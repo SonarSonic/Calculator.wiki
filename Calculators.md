@@ -3,22 +3,22 @@ Calculators require energy to function. They can be charged in the [Power Cube](
 ###Info Calculator
 <img src="http://i.imgur.com/R4rBLug.png" width="300px" height="300px" />
 
-Requires NEI. This Calculator allows you to see a brief summary of all the blocks/items in the mod, it organises all of them into categories to allow you to browse through the different parts of the mod.
+Requires NEI. Does not require energy to function. This Calculator allows you to see a brief summary of all the blocks/items in the mod, it organizes all of them into categories to allow you to browse through the different parts of the mod.
 
 ###Crafting Calculator
 <img src="http://i.imgur.com/AQHp6iF.png" width="300px" height="300px" />
 
-Portable crafting table that uses energy when you take the Crafting Result. It works just the same as a normal crafting table.
+Requires energy to function. Portable crafting table that uses energy when you take the Crafting Result. It works just the same as a normal crafting table. It can be charged in devices like a Power Cube.
 
 ###Basic Calculator
 <img src="http://i.imgur.com/SwV102w.png" width="300px" height="300px" />
 
-Adds two items together and takes damage when you take the result. It has over 200 hidden recipes, which can be unlocked using a [Research Chamber](https://github.com/SonarSonic/Calculator/wiki/Research-Chamber). It is required to reach the next stage.
+Requires energy to function. Adds two items together and loses energy when you take the result. It has over 200 hidden recipes, which can be unlocked using a [Research Chamber](https://github.com/SonarSonic/Calculator/wiki/Research-Chamber). It is required to reach the next stage. It can be charged in devices like a Power Cube.
 
 ###Scientific Calculator
 <img src="http://i.imgur.com/SeRjHPp.png" width="300px" height="300px" />
 
-Adds two items together, has durability that can be restored with the Power Cube.
+Requires energy to function. Adds two items together. Required to reach the next stage. It can be charged in devices like a Power Cube.
 
 ###Flawless Calculator
 <img src="http://i.imgur.com/y8V89e1.png" width="300px" height="300px" />
