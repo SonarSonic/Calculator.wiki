@@ -6,7 +6,7 @@ There are over 600 Recipes to find!
 
 Operation doesn't require energy.
 
-The recipes you discover can be used in Dynamic Calculator, Flawless Calculators etc. but only you can use them on your Calculator. If another player wants to use the recipe they will have to discover it also.
+The recipes you discover can be used in Dynamic Calculator, Flawless Calculators etc. Research is stored in your Research Chamber, you can fill a new Calculator with your researched recipes by placing it into your Research Chamber. Atomic and Dynamic Calculators (as they are blocks), need only be within 5 blocks of your Research Chamber to gain the new recipes.
 
 Research items by placing them in the GUI or by right-clicking the machine itself. Some circuits may contain a random recipe which can be researched just like any other item.
 
