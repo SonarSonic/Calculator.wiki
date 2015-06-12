@@ -1,4 +1,4 @@
-Calculators require energy to function. They can be charged in the [Power Cube](https://github.com/SonarSonic/Calculator/wiki/Power-Cube)
+Calculators require energy to function. They can be charged in the [Power Cube](https://github.com/SonarSonic/Calculator/wiki/Power-Cube) or similar charging blocks.
 
 ###Info Calculator
 <img src="http://i.imgur.com/R4rBLug.png" width="300px" height="300px" />
