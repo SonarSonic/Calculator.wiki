@@ -1,3 +1,12 @@
+####Version 1.7.4
+Updated to version 1.7.4!
+
+-Fixes Cauldron Incompatibility issues.
+
+-Changes to Research System.
+
+-Calculator Locators can now be bigger!!!
+
 ####Version 1.7.3
 Loads of bug fixes. Special thanks to "DrWhoCares" for pointing so many out.
 
