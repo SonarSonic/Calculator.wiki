@@ -1,12 +1,14 @@
 ![](http://i.imgur.com/RXx7ZfL.png)
 
 ###Usage
-Conducts lightning; this lightning energy can be exported as Redstone Flux. 
+Conducts lightning; this lightning energy (LE) can be exported as Redstone Flux. 
 The lightning energy can also be used to turn a Fire Diamond into an Electric Diamond within the Conductor Mast, this requires the energy of one lightning strike.
 
 Lightning strikes occur about once every 2 minutes; the mast will tell you the Wait Time until the next strike. However, if the Mast doesn’t know it will give you a random message instead.
 
-The Mast has the ability to change the world from Day to Night and vice versa, this requires 10000 LE
+The Mast has the ability to change the world from Day to Night and vice versa, this requires 10000 LE. It can also turn off and on the rain for the same cost.
+
+![](http://i.imgur.com/i141573.png)
 
 **Only exports power at the bottom**
 
