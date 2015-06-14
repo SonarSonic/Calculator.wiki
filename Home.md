@@ -28,8 +28,9 @@ Whoever said Calculators were boring?! Awesome Calculators, crazy items, mind-bl
 Feel free to use this in your Mod-Pack! Just let me know if you use the mod so I can see where it ends up!
 
 ### Spotlights
+[Dmitry Smirnov (Russian)](https://www.youtube.com/watch?v=tAxIxD7Z918)
 
-These spotlights are heavily outdated but still worth a watch!
+These two spotlights are heavily outdated but still worth a watch!
 
 [Dark Wolf Gaming (Trolling Bros)](https://www.youtube.com/watch?v=RwrGT2-e2-Y)
 
