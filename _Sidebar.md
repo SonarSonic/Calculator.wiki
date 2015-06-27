@@ -22,13 +22,19 @@
 * [Atomic Calculator](https://github.com/SonarSonic/Calculator/wiki/Atomic-Calculator)
 * [Dynamic Calculator](https://github.com/SonarSonic/Calculator/wiki/Dynamic-Calculator)
 * [Power Cube](https://github.com/SonarSonic/Calculator/wiki/Power-Cube)
-* [Advanced Power Cube](https://github.com/SonarSonic/Calculator/wiki/Advanced-Power-Cube)
 * [Reinforced Furnace](https://github.com/SonarSonic/Calculator/wiki/Reinforced-Furnace)
 * [Stone Separator](https://github.com/SonarSonic/Calculator/wiki/Stone-Separator)
-* [Algorithm Separator](https://github.com/SonarSonic/Calculator/wiki/Algorithm-Separator)
 * [Hunger Processor](https://github.com/SonarSonic/Calculator/wiki/Hunger-Processor)
+* [Basic & Advanced Greenhouse](https://github.com/SonarSonic/Calculator/wiki/Basic-&-Advanced-Greenhouse)
+
+####Advanced Machines
+* [Advanced Power Cube](https://github.com/SonarSonic/Calculator/wiki/Advanced-Power-Cube)
+* [Algorithm Separator](https://github.com/SonarSonic/Calculator/wiki/Algorithm-Separator)
 * [Health Processor](https://github.com/SonarSonic/Calculator/wiki/Health-Processor)
 * [Atomic Multiplier](https://github.com/SonarSonic/Calculator/wiki/Atomic-Multiplier)
+* [Flawless Greenhouse](https://github.com/SonarSonic/Calculator/wiki/Flawless-Greenhouse)
+* [Carbon Dioxide Generator](https://github.com/SonarSonic/Calculator/wiki/Carbon-Dioxide-Generator)
+* Flux Controller, Flux Plug, Flux Point
 
 ####Circuit Extraction Machines
 * [Extraction Chamber](https://github.com/SonarSonic/Calculator/wiki/Extraction-Chamber)
@@ -39,11 +45,6 @@
 * [Analysing Chamber](https://github.com/SonarSonic/Calculator/wiki/Analysing-Chamber)
 * [Storage Chamber](https://github.com/SonarSonic/Calculator/wiki/Storage-Chamber)
 * [Research Chamber](https://github.com/SonarSonic/Calculator/wiki/Research-Chamber)
-
-####Greenhouses
-* [Basic & Advanced Greenhouse](https://github.com/SonarSonic/Calculator/wiki/Basic-&-Advanced-Greenhouse)
-* [Flawless Greenhouse](https://github.com/SonarSonic/Calculator/wiki/Flawless-Greenhouse)
-* [Carbon Dioxide Generator](https://github.com/SonarSonic/Calculator/wiki/Carbon-Dioxide-Generator)
 
 ####Redstone Flux Generators
 * [Hand Cranked Generator](https://github.com/SonarSonic/Calculator/wiki/Hand-Cranked-Generator)
