@@ -1,9 +1,9 @@
 ###Misc
 #####Small Stone
-Obtained by: Byproduct of Extraction Chamber (Stone blocks), Algorithm Separator (Redstone, Gold Ore, Iron Ore), and Precision Chamber (Stone blocks including Clay, Gravel, Obsidian, and Nether Brick).
+Obtained by: Output of Extraction Chamber (Stone blocks), Algorithm Separator (Redstone, Gold Ore, Iron Ore), and Precision Chamber (Stone blocks including Clay, Gravel, Obsidian, and Nether Brick).
 Used in: Can be thrown to damage entities (Two hearts), or used on Dirt to create Gravel by right clicking
 #####Soil
-Byproduct of Extraction Chamber (Dirt), and Precision Chamber (Redstone, Lapis, Soulsand, Sandstone, Dirt and Reinforced Dirt).
+Output of Extraction Chamber (Dirt), and Precision Chamber (Redstone, Lapis, Soulsand, Sandstone, Dirt and Reinforced Dirt).
 Used in: Can be thrown to blind entities, or used on Dirt to create Farmland by right clicking
 ###Grenades
 ![](http://i.imgur.com/vPpeP2q.png)
