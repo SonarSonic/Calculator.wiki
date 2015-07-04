@@ -7,7 +7,7 @@ After many years of searching for circuits across the Overworld Calculus managed
 
 **World Theory**
 
-The simple truth that entire world is a Machine. Created as an experiment by another race. The world is also an endless power supply waited to be harnessed. However, its true power is unknown. To use this power it must first be stabilised otherwise the core of the world could malfunction, causing some very strange dangerous effects.
+The simple truth that the entire world is a Machine. Created as an experiment by another race. The world is also an endless power supply waited to be harnessed. However, its true power is unknown. To use this power it must first be stabilised otherwise the core of the world could malfunction, causing some very strange dangerous effects.
 
 **The End Sword**
 
