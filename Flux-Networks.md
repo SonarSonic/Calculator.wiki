@@ -8,6 +8,19 @@ The networks consist of three simple blocks
 #####Flux Controller: Manages the network
 
 ###Creating and a Network
-Open the Network Tab in the Flux Plug/Point/Controller's GUI
+
+Step 1) Open the Network Tab in the Flux Plug/Point/Controller's GUI
+
 ![](http://i.imgur.com/n73pLvg.png)
+
+Step 2) Name your network in the text box and click the '+' button
+
+![](http://i.imgur.com/pYPsrEQ.png)
+
+
+You will be automatically connected to the new network and it will be highlighted green.
+
+Note: You can't choose 'NETWORK' as a name.
+![](http://i.imgur.com/zojCq4W.png)
+
 
