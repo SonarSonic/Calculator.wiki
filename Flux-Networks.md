@@ -5,9 +5,11 @@ Flux Networks aim to give the user an easy way of distributing/managing power th
 
 The networks consist of three simple blocks
 
-#####Flux Plug: Adds energy to the Network
-#####Flux Point: Receives energy from the Network
-#####Flux Controller: Manages the network
+[Flux Plug](https://github.com/SonarSonic/Calculator/wiki/Flux-Plug): Adds energy to the Network
+
+[Flux Point](https://github.com/SonarSonic/Calculator/wiki/Flux-Point): Receives energy from the Network
+
+[Flux Controller](https://github.com/SonarSonic/Calculator/wiki/Flux-Controller): Manages the network
 
 
 ***
