@@ -2,7 +2,7 @@
 
 ###Usage
 
--The Flux Controller is used for managing Flux Networks. It gives you the ability to transfer Redstone Flux between dimensions and to wireless charge your inventory.
+-The Flux Controller is used for managing [Flux Networks](https://github.com/SonarSonic/Calculator/wiki/Flux-Networks). It gives you the ability to transfer Redstone Flux between dimensions and to wireless charge your inventory.
 
 -It requires a Flawless Diamond, six Reinforced Stone, and a Stable Stone to create, meaning you need at minimum a Flawless Calculator. It emits a light level of 15. 
 
