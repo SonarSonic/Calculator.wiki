@@ -4,7 +4,7 @@
 
 -You will need to connect to a Network to start sending power.
 
--The Flux Plug will only send Energy if it's containing chunk is loaded.
+-The Flux Plug will only send energy if its containing chunk is loaded.
 
 ###GUI Explanation
 ![](http://i.imgur.com/FRAfVC5.png)
