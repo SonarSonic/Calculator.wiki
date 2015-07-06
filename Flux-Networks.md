@@ -7,4 +7,7 @@ The networks consist of three simple blocks
 #####Flux Point: Receives energy from the Network
 #####Flux Controller: Manages the network
 
-###Creating and Connecting to a Network
+###Creating and a Network
+Open the Network Tab in the Flux Plug/Point/Controller's GUI
+![](http://i.imgur.com/n73pLvg.png)
+
