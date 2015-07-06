@@ -41,7 +41,6 @@
 * [Atomic Multiplier](https://github.com/SonarSonic/Calculator/wiki/Atomic-Multiplier)
 * [Flawless Greenhouse](https://github.com/SonarSonic/Calculator/wiki/Flawless-Greenhouse)
 * [Carbon Dioxide Generator](https://github.com/SonarSonic/Calculator/wiki/Carbon-Dioxide-Generator)
-* Flux Controller, Flux Plug, Flux Point
 
 ####Circuit Extraction Machines
 * [Extraction Chamber](https://github.com/SonarSonic/Calculator/wiki/Extraction-Chamber)
@@ -54,6 +53,9 @@
 * [Research Chamber](https://github.com/SonarSonic/Calculator/wiki/Research-Chamber)
 
 ####Redstone Flux Tools
+* [Flux Point](https://github.com/SonarSonic/Calculator/wiki/Flux-Point)
+* [Flux Plug ](https://github.com/SonarSonic/Calculator/wiki/Flux-Plug)
+* [Flux Controller](https://github.com/SonarSonic/Calculator/wiki/Flux-Controller)
 * [Hand Cranked Generator](https://github.com/SonarSonic/Calculator/wiki/Hand-Cranked-Generator)
 * [Starch, Redstone & Glowstone Extractors](https://github.com/SonarSonic/Calculator/wiki/Starch,-Redstone-&-Glowstone-Extractors)
 * [Conductor Mast](https://github.com/SonarSonic/Calculator/wiki/Conductor-Mast)
