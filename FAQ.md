@@ -3,6 +3,12 @@
 ### Q: Where should I report an issue?
 A: Here, on the [Issues Tab](https://github.com/SonarSonic/Calculator/issues)
 
+### Q: Is the mod Open Source?
+A: Yeah! Check out the code [here](https://github.com/SonarSonic/Calculator), feel free to help out if you wish.
+
+### Q: Where can I make a suggestion for the mod?
+A: Use the [Issues Tab](https://github.com/SonarSonic/Calculator/issues)
+
 ### Q: How do I extract energy from the 'Calculator Locator'?
 A: The 'Stable Stone' block below the 'Calculator Locator' can be removed. You can then place a cable below the 'Calculator Locator' to extract the energy.
 
