@@ -1,5 +1,8 @@
 ## FAQ
 
+### Q: Where should I report an issue?
+A: Here, on the issues tab to the right, or if you prefer on the issues tab on the curse home page.
+
 ### Q: How do I extract energy from the 'Calculator Locator'?
 A: The 'Stable Stone' block below the 'Calculator Locator' can be removed. You can then place a cable below the 'Calculator Locator' to extract the energy.
 
@@ -20,5 +23,3 @@ A: You are free to use the Mod as long as you tell me, so I can see where the Mo
 
 ### Q: Can I do a Mod Spotlight?
 A: Yes! Send me a link and I'll put it on the home page!
-
-
