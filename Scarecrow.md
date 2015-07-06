@@ -3,4 +3,4 @@
 
 ####Usage
 Accelerates the Growth of Crops within a 3 block radius (maximum seen above)
-And looks awesome!
+and looks awesome!
