@@ -11,7 +11,7 @@ The networks consist of three simple blocks
 
 
 ***
-###Creating and a Network
+###Creating a new Network
 
 Step 1) Open the Network Tab in the Flux Plug/Point/Controller's GUI
 
