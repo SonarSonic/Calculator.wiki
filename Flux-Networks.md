@@ -45,3 +45,8 @@ Step 3) Click the Tick button.
 Step 1) Open the network tab in the GUI
 
 Step 2) Find the network you wish to join and double click it, it will be highlighted green.
+
+###Network Gallery
+![](http://i.imgur.com/tIGanCn.png)
+![](http://i.imgur.com/xEBAsoI.png)
+![](http://i.imgur.com/tfPmtrw.png)
