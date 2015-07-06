@@ -1,5 +1,7 @@
+![](http://i.imgur.com/6l3zaqV.png)
+![](http://i.imgur.com/erpWy1r.png)
 ###Explanation
-Flux Networks aim to give the user an easy way of distributing/managing power throughout their base. They also allow the user to wireless charge their inventory and overclock the maximum flow of energy.
+Flux Networks aim to give the user an easy way of distributing/managing power throughout their base and across dimensions. They also allow the user to wireless charge their inventory and overclock the maximum flow of energy. Networks can transfer both EU and RF.
 
 The networks consist of three simple blocks
 
@@ -7,6 +9,8 @@ The networks consist of three simple blocks
 #####Flux Point: Receives energy from the Network
 #####Flux Controller: Manages the network
 
+
+***
 ###Creating and a Network
 
 Step 1) Open the Network Tab in the Flux Plug/Point/Controller's GUI
@@ -23,4 +27,21 @@ You will be automatically connected to the new network and it will be highlighte
 Note: You can't choose 'NETWORK' as a name.
 ![](http://i.imgur.com/zojCq4W.png)
 
+***
 
+###Renaming a Network
+
+Step 1) Open the network tab in the GUI
+
+Step 2) Change the name in the text box as you wish
+
+Step 3) Click the Tick button.
+
+
+***
+
+###Joining a Network
+
+Step 1) Open the network tab in the GUI
+
+Step 2) Find the network you wish to join and double click it, it will be highlighted green.
