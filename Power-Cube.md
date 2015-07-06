@@ -2,4 +2,4 @@
 ###Usage
 Possibly the most important block in the mod.
 
-Used for charging [Calculators](https://github.com/SonarSonic/Calculator/wiki/Calculators) & [Modules](https://github.com/SonarSonic/Calculator/wiki/Modules).
+Stores RF for charging [Calculators](https://github.com/SonarSonic/Calculator/wiki/Calculators) & [Modules](https://github.com/SonarSonic/Calculator/wiki/Modules).
