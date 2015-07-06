@@ -6,3 +6,5 @@ The networks consist of three simple blocks
 #####Flux Plug: Adds energy to the Network
 #####Flux Point: Receives energy from the Network
 #####Flux Controller: Manages the network
+
+###Creating and Connecting to a Network
