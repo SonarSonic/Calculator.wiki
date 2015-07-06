@@ -18,12 +18,6 @@ Connected Block
 See the [Flawless Greenhouse](https://github.com/SonarSonic/Calculator/wiki/Flawless-Greenhouse)
 #####Crank Handle
 See the [Hand Cranked Generator](https://github.com/SonarSonic/Calculator/wiki/Hand-Cranked-Generator)
-#####Scarecrow
-![](http://i.imgur.com/WnjN1wx.png)
-![](http://i.imgur.com/tDCIF5g.png)
-
-Accelerates the Growth of Crops within a 3 block radius (maximum seen above)
-And looks awesome!
 #####Gas Lantern
 ![](http://i.imgur.com/bpZ4716.png)
 
