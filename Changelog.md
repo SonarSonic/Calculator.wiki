@@ -1,3 +1,24 @@
+####Version 1.7.5
+-Added Flux Controller
+
+-Added Flux Plug
+
+-Added Flux Point
+
+-Added Rain Sensor
+
+-Added Weather Controller
+
+-Added Fences for all the woods.
+
+-Fixed Storage Chamber Glitch & Incompatibility with Thermal Dynamics
+
+-Fixed progress bar glitch.
+
+-Changes to Speed/Energy upgrade system.
+
+-Moving stack glitches with Calculators
+
 ####Version 1.7.4
 Updated to version 1.7.4!
 
