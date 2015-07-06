@@ -1,7 +1,7 @@
 ## FAQ
 
 ### Q: Where should I report an issue?
-A: Here, on the issues tab to the right, or if you prefer on the issues tab on the curse home page.
+A: Here, on the [Issues Tab](https://github.com/SonarSonic/Calculator/issues), or if you prefer on the [Issues Tab](http://minecraft.curseforge.com/mc-mods/225104-calculator/issues) on the curse home page.
 
 ### Q: How do I extract energy from the 'Calculator Locator'?
 A: The 'Stable Stone' block below the 'Calculator Locator' can be removed. You can then place a cable below the 'Calculator Locator' to extract the energy.
