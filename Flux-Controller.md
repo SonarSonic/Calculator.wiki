@@ -1,3 +1,5 @@
+![](http://i.imgur.com/1uFSYJ2.png)
+
 ###Usage
 
 -The Flux Controller is used for managing Flux Networks. It gives you the ability to transfer Redstone Flux between dimensions and to wireless charge your inventory.
@@ -74,13 +76,9 @@ Allows the owner and any shared users to connect to the network.
 
 ###Gallery
 
-***Flux Controller***
-
-![](http://i.imgur.com/1uFSYJ2.png)
-
 ***Flux Controller GUI***
 
-![]()
+![](http://i.imgur.com/ru6keg3.png)
 
 ***Flux Controller Recipe***
 
