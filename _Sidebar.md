@@ -20,7 +20,8 @@
 * [Flux Networks](https://github.com/SonarSonic/Calculator/wiki/Flux-Networks)
 
 ####Blocks
-[Scarecrow](https://github.com/SonarSonic/Calculator/wiki/Scarecrow)
+* [Scarecrow](https://github.com/SonarSonic/Calculator/wiki/Scarecrow)
+* [Lanterns](https://github.com/SonarSonic/Calculator/wiki/Lanterns)
 
 ####Standard Machines
 * [Atomic Calculator](https://github.com/SonarSonic/Calculator/wiki/Atomic-Calculator)
