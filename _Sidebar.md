@@ -47,7 +47,7 @@
 * [Storage Chamber](https://github.com/SonarSonic/Calculator/wiki/Storage-Chamber)
 * [Research Chamber](https://github.com/SonarSonic/Calculator/wiki/Research-Chamber)
 
-####Redstone Flux Generators
+####Redstone Flux Tools
 * [Hand Cranked Generator](https://github.com/SonarSonic/Calculator/wiki/Hand-Cranked-Generator)
 * [Starch, Redstone & Glowstone Extractors](https://github.com/SonarSonic/Calculator/wiki/Starch,-Redstone-&-Glowstone-Extractors)
 * [Conductor Mast](https://github.com/SonarSonic/Calculator/wiki/Conductor-Mast)
