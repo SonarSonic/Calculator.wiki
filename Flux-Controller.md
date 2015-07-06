@@ -78,7 +78,7 @@ Allows the owner and any shared users to connect to the network.
 
 ***Flux Controller GUI***
 
-![](http://i.imgur.com/ru6keg3.png)
+![](http://i.imgur.com/EJYU3XB.png)
 
 ***Flux Controller Recipe***
 
