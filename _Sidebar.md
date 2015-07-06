@@ -16,7 +16,7 @@
 * [Tools](https://github.com/SonarSonic/Calculator/wiki/Tools)
 * [Trees](https://github.com/SonarSonic/Calculator/wiki/Trees)
 * [Special Items](https://github.com/SonarSonic/Calculator/wiki/Special-Items)
-* [Blocks](https://github.com/SonarSonic/Calculator/wiki/Blocks)
+* [Standard Blocks](https://github.com/SonarSonic/Calculator/wiki/Blocks)
 * [Flux Networks](https://github.com/SonarSonic/Calculator/wiki/Flux-Networks)
 
 ####Blocks
