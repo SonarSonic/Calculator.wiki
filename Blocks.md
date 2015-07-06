@@ -16,16 +16,9 @@ Indestructible in every way, the same as bedrock, it can only be destroyed with 
 Connected Block
 #####Flawless Glass
 See the [Flawless Greenhouse](https://github.com/SonarSonic/Calculator/wiki/Flawless-Greenhouse)
+
 #####Crank Handle
 See the [Hand Cranked Generator](https://github.com/SonarSonic/Calculator/wiki/Hand-Cranked-Generator)
-#####Gas Lantern
-![](http://i.imgur.com/bpZ4716.png)
-
-Used in [Basic & Advanced Greenhouses](https://github.com/SonarSonic/Calculator/wiki/Basic-&-Advanced-Greenhouse)
-#####Basic Lantern
-![](http://i.imgur.com/Y2Pa4XJ.png)
-
-The Calculator equivalent of a Torch!
 
 ###Decorative
 ![](http://i.imgur.com/PSZ9DWW.png)
