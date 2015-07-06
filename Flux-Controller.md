@@ -4,7 +4,7 @@
 
 -It requires a Flawless Diamond, six Reinforced Stone, and a Stable Stone to create, meaning you need at minimum a Flawless Calculator. It emits a light level of 15. 
 
--The Flux Controller must be connected to a Network ID - See Flux Networks.
+-The Flux Controller must be connected to a Network ID 
 -Only one Flux Controller is allowed per network.
 
 -The controller has four main functions detailed below.
