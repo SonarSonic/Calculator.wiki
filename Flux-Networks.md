@@ -1,7 +1,7 @@
 ![](http://i.imgur.com/6l3zaqV.png)
 ![](http://i.imgur.com/erpWy1r.png)
 ###Explanation
-Flux Networks aim to give the user an easy way of distributing/managing power throughout their base and across dimensions. They also allow the user to wireless charge their inventory and overclock the maximum flow of energy. Networks can transfer both EU and RF. Networks are capable of transferring billions of RF/t / EU/t.
+Flux Networks aim to give the user an easy way of distributing/managing power throughout their base and across dimensions. They also allow the user to wireless charge their inventory and overclock the maximum flow of energy. Networks can transfer both EU and RF. Networks are capable of transferring billions of RF/t & EU/t.
 
 The networks consist of three simple blocks
 
