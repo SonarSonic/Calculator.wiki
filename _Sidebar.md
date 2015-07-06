@@ -22,6 +22,8 @@
 ####Blocks
 * [Scarecrow](https://github.com/SonarSonic/Calculator/wiki/Scarecrow)
 * [Lanterns](https://github.com/SonarSonic/Calculator/wiki/Lanterns)
+* [Rain Sensor](https://github.com/SonarSonic/Calculator/wiki/Rain-Sensor)
+* [Weather Controller](https://github.com/SonarSonic/Calculator/wiki/Weather-Controller)
 
 ####Standard Machines
 * [Atomic Calculator](https://github.com/SonarSonic/Calculator/wiki/Atomic-Calculator)
