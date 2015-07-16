@@ -5,6 +5,8 @@ Whoever said Calculators were boring?! Awesome Calculators, crazy items, mind-bl
 
 ##### Calculator has thousands of recipes which are all fully integrated with NEI so I will not be listing any here!
 
+You can suggest new ideas and see stuff that will be in new updates on my  Twitter Page :)
+
 ###Main
 * [Home](https://github.com/SonarSonic/Calculator/wiki)
 * [FAQ](https://github.com/SonarSonic/Calculator/wiki/FAQ)
