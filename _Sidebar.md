@@ -31,6 +31,7 @@
 * [Power Cube](https://github.com/SonarSonic/Calculator/wiki/Power-Cube)
 * [Reinforced Furnace](https://github.com/SonarSonic/Calculator/wiki/Reinforced-Furnace)
 * [Stone Separator](https://github.com/SonarSonic/Calculator/wiki/Stone-Separator)
+* [Docking Station](https://github.com/SonarSonic/Calculator/wiki/Docking-Station)
 * [Hunger Processor](https://github.com/SonarSonic/Calculator/wiki/Hunger-Processor)
 * [Basic & Advanced Greenhouse](https://github.com/SonarSonic/Calculator/wiki/Basic-&-Advanced-Greenhouse)
 
