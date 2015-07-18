@@ -1,4 +1,4 @@
-![](http://i.imgur.com/9FNUsOH.png)
+![](http://i.imgur.com/R0YbK1N.png)
 ###Usage
 Can extract Energy and Items from Circuits.
 
