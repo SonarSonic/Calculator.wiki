@@ -1,4 +1,4 @@
-![](http://i.imgur.com/JG9U1qM.png)
+![](http://i.imgur.com/nrkc78x.png)
 ###Usage
 A separator with 1 input slot and 2 output slots.
 
