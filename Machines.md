@@ -11,6 +11,7 @@ Most machines can have item import/export automated. The colours of each GUI slo
 * [Dynamic Calculator](https://github.com/SonarSonic/Calculator/wiki/Dynamic-Calculator)
 * [Power Cube](https://github.com/SonarSonic/Calculator/wiki/Power-Cube)
 * [Reinforced Furnace](https://github.com/SonarSonic/Calculator/wiki/Reinforced-Furnace)
+* [Docking Station](https://github.com/SonarSonic/Calculator/wiki/Docking-Station)
 * [Stone Separator](https://github.com/SonarSonic/Calculator/wiki/Stone-Separator)
 * [Hunger Processor](https://github.com/SonarSonic/Calculator/wiki/Hunger-Processor)
 * [Basic & Advanced Greenhouse](https://github.com/SonarSonic/Calculator/wiki/Basic-&-Advanced-Greenhouse)
