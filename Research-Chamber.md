@@ -1,5 +1,6 @@
 ![](http://i.imgur.com/kZQpY9Q.png)
 ###Usage
+CURRENTLY THIS IS DISABLED (1.7.6) - SYSTEM NEEDS CHANGING
 Used for Researching Blocks/Items to discover new recipes
 
 There are over 600 Recipes to find!
