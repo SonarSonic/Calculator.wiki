@@ -1,11 +1,13 @@
 ![](http://i.imgur.com/BLwN5I4.png)
 ![](http://i.imgur.com/Yv9YMQ5.png)
 
-Whoever said Calculators were boring?! Awesome Calculators, crazy items, mind-blowing machines, teleportation, power generation, power distribution, Automated Crop Growth and hundreds of hidden recipes. Change the way you craft, change the way you play, change the way you think. 
+Whoever said Calculators were boring?! Awesome Calculators, crazy items and mind-blowing machines. Change the way you craft, change the way you play, change the way you think.  
+
+Calculator introduces a brand new crafting mechanism adding Hand-Held Calculators which can combine items together, manage your health and hunger, store items, store energy, teleport, craft and change the world around you. They open up the possibility to create Redstone-Flux Networks, Multi-Block Redstone-Flux Generators, Crop Growth/Acceleration Tools, Machines, Unbreakable Tools, Food, Growable Fuels and even a Grenade.   
 
 ##### Calculator has thousands of recipes which are all fully integrated with NEI so I will not be listing any here!
 
-You can suggest new ideas and see stuff that will be in new updates on my  Twitter Page :)
+You can suggest new ideas and see stuff that will be in new updates on my [Twitter Page](https://twitter.com/oelansdell)
 
 ###Main
 * [Home](https://github.com/SonarSonic/Calculator/wiki)
