@@ -3,12 +3,12 @@
 
 Whoever said Calculators were boring?! Awesome Calculators, crazy items and mind-blowing machines. Change the way you craft, change the way you play, change the way you think.  
 
-###Description
+***
 Calculator introduces a brand new crafting mechanism adding Hand-Held Calculators which can combine items together, manage your health and hunger, store items, store energy, teleport, craft and change the world around you. They open up the possibility to create Redstone-Flux Networks, Multi-Block Redstone-Flux Generators, Crop Growth/Acceleration Tools, Machines, Unbreakable Tools, Food, Growable Fuels and even a Grenade.   
 
 ##### Calculator has thousands of recipes which are all fully integrated with NEI so I will not be listing any here!
-
 You can suggest new ideas and see stuff that will be in new updates on my [Twitter Page](https://twitter.com/oelansdell)
+***
 
 ###Main
 * [Home](https://github.com/SonarSonic/Calculator/wiki)
@@ -29,8 +29,12 @@ You can suggest new ideas and see stuff that will be in new updates on my [Twitt
 * [Special Items](https://github.com/SonarSonic/Calculator/wiki/Special-Items)
 * [Special Blocks](https://github.com/SonarSonic/Calculator/wiki/Special-Blocks)
 
+***
+
 ### Mod Packs
 Feel free to use this in your Mod-Pack! Just let me know if you use the mod so I can see where it ends up!
+
+***
 
 ### Spotlights
 
@@ -39,5 +43,5 @@ Feel free to use this in your Mod-Pack! Just let me know if you use the mod so I
 [Celianoren Minecraft](https://www.youtube.com/watch?v=YwzpDZ-RcYg)
 
 [Dmitry Smirnov (Russian)](https://www.youtube.com/watch?v=tAxIxD7Z918)
-
+***
 ###Wiki maintained by Sonar Sonic and DrWhoCares
