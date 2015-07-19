@@ -25,6 +25,7 @@
 * [Rain Sensor](https://github.com/SonarSonic/Calculator/wiki/Rain-Sensor)
 * [Weather Controller](https://github.com/SonarSonic/Calculator/wiki/Weather-Controller)
 * [Magnetic Flux](https://github.com/SonarSonic/Calculator/wiki/Magnetic-Flux)
+* [Calculator Screen](https://github.com/SonarSonic/Calculator/wiki/Calculator-Screen)
 
 ####Standard Machines
 * [Atomic Calculator](https://github.com/SonarSonic/Calculator/wiki/Atomic-Calculator)
