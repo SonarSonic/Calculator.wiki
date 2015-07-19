@@ -1,5 +1,5 @@
 ![](http://i.imgur.com/Yv9YMQ5.png)
-## Calculator by Sonar Sonic
+![](http://i.imgur.com/xrtb7WO.png)
 
 Whoever said Calculators were boring?! Awesome Calculators, crazy items, mind-blowing machines, teleportation, power generation, power distribution, Automated Crop Growth and hundreds of hidden recipes. Change the way you craft, change the way you play, change the way you think. 
 
