@@ -44,4 +44,4 @@ Feel free to use this in your Mod-Pack! Just let me know if you use the mod so I
 
 [Dmitry Smirnov (Russian)](https://www.youtube.com/watch?v=tAxIxD7Z918)
 ***
-###Wiki maintained by Sonar Sonic and DrWhoCares
+###Wiki maintained by Ollie Lansdell (Sonar Sonic) and DrWhoCares
