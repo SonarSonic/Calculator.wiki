@@ -1,7 +1,7 @@
 ![](http://i.imgur.com/pZxIx3C.png)
 ###Usage
 
-Faster charging and discharging.
+Faster charging and discharging than the normal Power Cube.
 
 It allows you to convert from EU to RF or RF to EU for use with blocks from other mods.
 
