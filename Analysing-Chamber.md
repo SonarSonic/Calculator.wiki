@@ -10,4 +10,4 @@
 
 -The process of extraction can be automated.
 
-- Allows circuits to be placed in a Storage Chamber.
+-Allows circuits to be placed in a Storage Chamber.
