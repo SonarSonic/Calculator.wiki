@@ -1,7 +1,6 @@
 ![](http://i.imgur.com/kZQpY9Q.png)
 ###Usage
-#####CURRENTLY THIS IS DISABLED FROM (1.7.6) ONWARDS - SYSTEM NEEDS CHANGING - IT WILL BE ADDED BACK WHEN I HAVE THE TIME TO MOD AGAIN 
--Ollie
+#####CURRENTLY THIS IS DISABLED FROM (1.7.6) ONWARDS - SYSTEM NEEDS CHANGING
 
 Used for Researching Blocks/Items to discover new recipes
 
