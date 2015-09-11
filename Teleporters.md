@@ -2,7 +2,9 @@
 
 ##Usage
 
--Teleports players from one point to another between dimensions.
+-Teleports players from one destination to another.
+
+-It can transport players between dimensions.
 
 -Destinations can be password protected.
 
