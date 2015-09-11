@@ -44,6 +44,7 @@
 * [Atomic Multiplier](https://github.com/SonarSonic/Calculator/wiki/Atomic-Multiplier)
 * [Flawless Greenhouse](https://github.com/SonarSonic/Calculator/wiki/Flawless-Greenhouse)
 * [Carbon Dioxide Generator](https://github.com/SonarSonic/Calculator/wiki/Carbon-Dioxide-Generator)
+* [Teleporters](https://github.com/SonarSonic/Calculator/wiki/Teleporters)
 
 ####Circuit Extraction Machines
 * [Extraction Chamber](https://github.com/SonarSonic/Calculator/wiki/Extraction-Chamber)
