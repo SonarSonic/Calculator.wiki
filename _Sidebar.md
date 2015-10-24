@@ -36,6 +36,7 @@
 * [Docking Station](https://github.com/SonarSonic/Calculator/wiki/Docking-Station)
 * [Hunger Processor](https://github.com/SonarSonic/Calculator/wiki/Hunger-Processor)
 * [Basic & Advanced Greenhouse](https://github.com/SonarSonic/Calculator/wiki/Basic-&-Advanced-Greenhouse)
+* [Assimilators](https://github.com/SonarSonic/Calculator/wiki/Assimilators)
 
 ####Advanced Machines
 * [Advanced Power Cube](https://github.com/SonarSonic/Calculator/wiki/Advanced-Power-Cube)
