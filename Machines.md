@@ -34,6 +34,7 @@ Most machines can have item import/export automated. The colours of each GUI slo
 * [Analysing Chamber](https://github.com/SonarSonic/Calculator/wiki/Analysing-Chamber)
 * [Storage Chamber](https://github.com/SonarSonic/Calculator/wiki/Storage-Chamber)
 * [Research Chamber](https://github.com/SonarSonic/Calculator/wiki/Research-Chamber)
+* [Assimilators](https://github.com/SonarSonic/Calculator/wiki/Assimilators)
 
 ####Redstone Flux Tools
 * [Flux Point](https://github.com/SonarSonic/Calculator/wiki/Flux-Point)
