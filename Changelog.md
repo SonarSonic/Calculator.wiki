@@ -1,3 +1,109 @@
+####Version 1.8.5
+PLEASE DELETE ALL CONFIG FILES!!!!!
+
+##### **THE BALANCING UPDATE**
+Okay, this update makes the mod a lot more Energy intense, it was getting too OP so things are about to get much harder.
+Now almost every machine generates 5x less power and requires 5x more
+Other things require more power too e.g. Flawless Calculator
+Recipes have been changed to make some things harder e.g. Atomic Multiplier, Weather Controller
+
+ 
+
+**Additions**
+
+-Added Stone Assimilator
+
+-Added Algorithm Assimilator
+
+-Added Config for Scarecrow and Weather Controller 
+
+
+**Changes**
+
+-Config: changed config folder name from "CalculatorMod" to "calculator"
+
+-Machines: Require 5x more power
+
+-Tree leaves: Now grow back, when a tree is planted nothing is grown.
+
+-Diamond Tree: Now harvests Flawless Diamonds and Weakened Diamonds but no regular diamonds.
+
+-Diamond Sapling: Can only be planted on End Diamond Block which becomes grass when grown.
+
+-Flawless Calculator: Can hold more power
+
+-Flawless Calculator: Requires power to Teleport
+
+-Flawless Calculator: Requires more power to throw grenades
+
+-Health Processor: Most items now create half as much health points.
+
+-Calculator Locator: Generates 5x less power
+
+-Conductor Mast: Generates 5x less power
+
+-Greenhouses: Require 3x more power
+
+-Atomic Multiplier: Now requires 1.5 billion RF
+
+-Atomic Multiplier: Recipe is much much harder
+
+-Weather Controller: Now requires 250000RF per operation as default
+
+-Weather Controller: Requires Nether Star to craft
+
+
+**Fixes**
+
+-Flawless Calculator: Teleport derpyness
+
+-More random fixes
+
+####Version 1.8.4
+-Added Teleporters!!
+
+-Bug fixes
+
+####Version 1.8.3
+
+-More fixes
+
+####Version 1.8.2
+
+-Bug fixes
+
+####Version 1.8.1
+-Fixes wierd Calculator glitches...hopefully :)
+
+-Fixes problems with Crafting Calculator
+
+-Fixes Storage Module not opening.
+
+-You can not shift-right click recipes in Calculators with NEI
+####Version 1.8.0
+-Fixed crash when crafting with Calculators, in old versions of JAVA
+####Version 1.7.7s
+-More final fixes
+-If your making  a mod-pack use this version instead of 1.7.7 as it is by far the most stable.
+####Version 1.7.7
+-Final Fixes
+
+-Conductor Mast Rendering
+
+-Dynamic Calculator Recipes
+####Version 1.7.6
+-Visual overhaul on Extraction Chambers
+
+-Added Magnetic Flux - Magnetising items on the ground!
+
+-Added Docking Station - For auto crafting Calculator Recipes!
+
+-Added Fences
+
+-Disabled Research Chamber - It will return, but it cause a lot of problems
+
+-Loads of fixes
+
 ####Version 1.7.5
 -Added Flux Controller
 
