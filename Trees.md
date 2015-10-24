@@ -1,5 +1,7 @@
 ![](http://i.imgur.com/4FxQ0gs.png)
-None of the Calculator trees occur naturally, they can only be made. There is currently four trees, each of a different tier with Diamond being the highest. None of the drops from trees regrow, their saplings must be made again and replanted.
+None of the Calculator trees occur naturally, they can only be made. There are currently four trees, each of a different tier with Diamond being the highest. As of version 1.8.5 the trees start with nothing on their leaves and you must wait for them to grow, once picked they will grow back. In earlier versions none of the drops from trees regrow, their saplings had to be made again and replanted.
+
+Tree harvesting can be automated with [Assimilators](https://github.com/SonarSonic/Calculator/wiki/Assimilators).
 
 ###Amethyst
 ![](http://i.imgur.com/fRn16JA.png)
@@ -19,4 +21,4 @@ See the [Sickle](https://github.com/SonarSonic/Calculator/wiki/Tools#sickle). Cr
 ###Diamond
 ![](http://i.imgur.com/wZAKKAq.png)
 
-See the [Sickle](https://github.com/SonarSonic/Calculator/wiki/Tools#sickle). Created by using a Pear Sapling, two End Diamonds, and an End Stone in a Flawless Calculator. Yields Diamonds or Weakened Diamonds when right clicked with a sickle. There is no alternate crafting method.
+See the [Sickle](https://github.com/SonarSonic/Calculator/wiki/Tools#sickle). Created by using a Pear Sapling, two End Diamonds, and an End Stone in a Flawless Calculator. The sapling must be planted on an End Diamond Block. Yields Flawless Diamonds or Weakened Diamonds when right clicked with a sickle. There is no alternate crafting method.
