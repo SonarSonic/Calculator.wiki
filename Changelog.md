@@ -1,3 +1,18 @@
+####Version 1.8.8
+-Adds MineTweaker thanks to AEnterprise the creator of BuildcraftAdditions
+
+-Adds config option for  Tool Models
+
+####Version 1.8.7
+-Fixes Servers Crashing at Startup. Sorry everyone :(
+
+-Conductor Mast produces more power.
+
+####Version 1.8.6
+-Added support for AgriCraft Crops!
+
+-Added loads of types of Stable Stone!
+
 ####Version 1.8.5
 PLEASE DELETE ALL CONFIG FILES!!!!!
 
