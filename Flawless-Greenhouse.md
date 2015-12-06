@@ -32,11 +32,9 @@ You dictate the power of this greenhouse as the speed at which it plants, grows 
 
 ***
 
-**Step 7:** Place chests for the input and output like for the [Basic & Advanced Greenhouse](https://github.com/SonarSonic/Calculator/wiki/Basic-&-Advanced-Greenhouse), this time they must be placed on the end of each side.
-![](http://i.imgur.com/FZkXTlY.png)
+**Step 7:** Place a chest/storage system behind the Greenhouse otherwise Items will start spewing on the floor! [Basic & Advanced Greenhouse](https://github.com/SonarSonic/Calculator/wiki/Basic-&-Advanced-Greenhouse)
+![](http://imgur.com/k5ivLHs.png)
 
-INPUT on the left and OUTPUT on the RIGHT, these chest must be placed for the greenhouse to function. 
-
-Be warned this is completely End Game and pointless unless you want to show off how many carrots you have! Also be warned this Greenhouse is rapid and will fill your chests very quickly and will leaves hundreds of items spewing out on the floor if you’re not careful
+Be warned this Greenhouse is rapid. Makes sure you have plenty of Storage Ready!
 
  
