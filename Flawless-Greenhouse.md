@@ -32,7 +32,7 @@ You dictate the power of this greenhouse as the speed at which it plants, grows 
 
 ***
 
-**Step 7:** Place a chest/storage system behind the Greenhouse otherwise Items will start spewing on the floor! [Basic & Advanced Greenhouse](https://github.com/SonarSonic/Calculator/wiki/Basic-&-Advanced-Greenhouse)
+**Step 7:** Place a chest/storage system behind the Greenhouse otherwise Items will start spewing on the floor! Like with the [Basic & Advanced Greenhouse](https://github.com/SonarSonic/Calculator/wiki/Basic-&-Advanced-Greenhouse)
 ![](http://imgur.com/k5ivLHs.png)
 
 Be warned this Greenhouse is rapid. Makes sure you have plenty of Storage Ready!
