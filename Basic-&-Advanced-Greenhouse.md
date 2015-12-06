@@ -28,7 +28,7 @@ When you Shift-Click the greenhouse it will tell you of any problems with the bu
 
 If there are no problems, shift-clicked will build the greenhouse!
 
-You will also need some input and output chests, this are required for operation! (You can use a hunger processor as the output)
+You will also need an input/output chest this should be placed directly behind the Greenhouse, otherwise the Greenhouse will drop Items on the ground.
 
  
 ####Basic Greenhouse
