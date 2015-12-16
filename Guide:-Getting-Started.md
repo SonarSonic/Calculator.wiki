@@ -59,7 +59,7 @@ At this stage you can create all the main building blocks of the mod including s
 * Enriched Gold
 * Enriched Gold Ingot
 
-Essential crafting items, also required to make tools. Enriched Gold Ingots are obtained by smelting Enriched Gold
+Essential crafting items, also required to make tools. Enriched Gold Ingots are obtained by smelting Enriched Gold.
 
 * Enriched Coal
 * Broccoli Seeds
@@ -67,3 +67,36 @@ Essential crafting items, also required to make tools. Enriched Gold Ingots are 
 * Cooked Broccoli
 * Baby Grenade
 * Prunae Seeds
+
+Broccoli seeds can be crafted at this stage which will grow into Broccoli which can be smelted and turned to Cooked Broccoli, which is a potential food source for use with the Basic Greenhouse. Enriched Coal is a good starting fuel made with Redstone and Iron but later Calculators provide more powerful versions. The Baby Grenade is just a bit of fun, but is also required for crafting the full Grenade later on. Prunae Seeds will become useful when you have an Advanced Greenhouse as they give you the ability to grow fuel as Coal Dust which can then be combined to become Enriched Coal.
+
+***
+###Scientific Calculator
+Almost identical to the first Calculator but this gives you the divide function which enable you to create even more advanced items.
+
+Again here is what you can create once you have this Calculator.
+
+***
+
+####Tools
+* Redstone Tools
+* Weakened Diamond Tools
+
+Find out more about the tools [here](https://github.com/SonarSonic/Calculator/wiki/Tools).
+
+***
+
+####Machines
+* Advanced Power Cube
+* Starch Extractor
+* Extraction Chamber
+* Reassembly Chamber
+* Restoration Chamber
+* Precision Chamber
+* Analysing Chamber
+* Advanced Greenhouse
+* Hunger Processor
+
+***
+
+####
