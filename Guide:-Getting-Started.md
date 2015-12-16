@@ -9,28 +9,42 @@ These two machines are a great place to start as they allow for some very basic 
 ###Calculator
 Once you have crafted you first Calculator you will need to charge it using the Power Cube. Now by right clicking the Calculator you can access its GUI which is used for combining two items together which opens up all the possibilities of the mod.
 
-Tools
--Wrench
--Sickle
+These are all the things you can create once you have a Calculator, although some require additional crafting/growing/smelting.
 
-Blocks
--Lantern
--Scarecrow
--Gas Lantern
--Rain Sensor
+####Tools
+* Wrench
+* Sickle
+* Reinforced Stone Tools
+* Reinforced Iron Tools
+* Enriched Gold Tools
 
--Reinforced Stone
--Reinforced Stone Brick
--Reinforced Dirt
--Reinforced Dirt Brick
--Stable Stone
--Stable Glass
--Clear Stable Glass
+####Machines
+* Stone Separator
+* Stone Assimilator
+* Basic Greenhouse
+* Docking Station
 
-Items
--Reinforced Iron Ingots
--Enriched Gold
--Enriched Coal
--Broccoli Seeds
--Baby Grenade
 
+####Blocks
+* Lantern
+* Scarecrow
+* Gas Lantern
+* Rain Sensor
+* Reinforced Stone
+* Reinforced Stone Brick
+* Reinforced Dirt
+* Reinforced Dirt Brick
+* Stable Stone
+* Stable Glass
+* Clear Stable Glass
+
+####Items
+* Reinforced Iron Ingots
+* Enriched Gold
+* Enriched Gold Ingot
+* Enriched Coal
+* Broccoli Seeds
+* Broccoli
+* Cooked Broccoli
+* Baby Grenade
+* Prunae Seeds
