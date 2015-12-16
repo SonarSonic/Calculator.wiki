@@ -1,6 +1,5 @@
 #####Stable Stone
-![](http://i.imgur.com/ZA1Ec3Z.png)
-
+![](http://imgur.com/zFTblAy.png)
 Connected Block
 
 Used in [Calculator Locator](https://github.com/SonarSonic/Calculator/wiki/Calculator-Locator-&-Plug)
