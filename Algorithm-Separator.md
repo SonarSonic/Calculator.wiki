@@ -1,6 +1,6 @@
 ![](http://i.imgur.com/iVdBQ3Q.png)
 ##Algorithm Separator
-**Operation:** RF Powered Separator which uses 1000 RF per item, it is essential for the extraction of Tanzanite from lapis
+**Operation:** RF Powered Separator with 1 input slot and 2 output slots which uses 1000 RF per item, it is essential for the extraction of Tanzanite from lapis
 
 **Upgradable:** It is compatible with [Energy & Speed Upgrades](https://github.com/SonarSonic/Calculator/wiki/Circuits#speed-upgrades).
 
