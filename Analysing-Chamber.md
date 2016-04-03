@@ -1,13 +1,8 @@
 ![](http://i.imgur.com/R0YbK1N.png)
-###Usage
--Can extract Energy and Items from Circuits.
 
--Doesn't require energy for it's operation
+##Analysing Chamber
+**Operation:** A machine used for extracting energy and items from Circuits. It doesn't require power for this operation. Once circuits have been 'Analysed' they can be placed in the Storage Chamber. The Analysing chamber also shows if the circuit is 'Stable' or not. These Stable Circuits can be used for stabilising Calculator Plugs.
 
--The energy taken from circuits can be taken out from the bottom of the block.
+**Upgradable:** It is compatible with [Void Upgrades](https://github.com/SonarSonic/Calculator/wiki/Circuits#void-upgrades). These will destroy useless items and prevent you from having to sort them.
 
--The items can be taken out from any of the sides.
-
--The process of extraction can be automated.
-
--Allows circuits to be placed in a Storage Chamber.
+**Automation:** Like most Calculator Machines the Analysing Chamber has reconfigurable sides which can be changed by right-clicking the side with a Wrench. It has two configurations (Input and Output).
