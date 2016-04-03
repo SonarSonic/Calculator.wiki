@@ -1,5 +1,7 @@
 ![](http://i.imgur.com/iVdBQ3Q.png)
-###Usage
-A separator with 1 input slot and 2 output slots.
+##Algorithm Separator
+**Operation:** RF Powered Separator which uses 1000 RF per item, it is essential for the extraction of Tanzanite from lapis
 
-Used for extracting Tanzanite from Lapis
+**Upgradable:** It is compatible with [Energy & Speed Upgrades](https://github.com/SonarSonic/Calculator/wiki/Circuits#speed-upgrades).
+
+**Automation:** Like most Calculator Machines it has reconfigurable sides which can be changed by right-clicking the side with a Wrench. It has two configurations (Input and Output).
