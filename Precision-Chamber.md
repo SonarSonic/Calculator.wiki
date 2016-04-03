@@ -1,5 +1,7 @@
 ![](http://i.imgur.com/nrkc78x.png)
-###Usage
-A separator with 1 input slot and 2 output slots.
+##Precision Chamber
+**Operation:** RF Powered Extractor which uses 1000 RF per item. It is a tier up from the Extraction Chamber. It is used for obtaining Dirt/Damaged circuits from Dirt/Stone. It will always return a circuit. It can also be used for obtaining specific circuits for use in crafting by using other blocks.
 
-Used to extract a specific type of circuit for use in crafting Items/Blocks which require specific circuits.
+**Upgradable:** It is compatible with [Energy & Speed Upgrades](https://github.com/SonarSonic/Calculator/wiki/Circuits#speed-upgrades).
+
+**Automation:** Like most Calculator Machines the Reinforced Furnace has reconfigurable sides which can be changed by right-clicking the side with a Wrench. It has two configurations (Input and Output).
