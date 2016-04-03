@@ -1,17 +1,48 @@
-####Version 1.8.8
--Adds MineTweaker thanks to AEnterprise the creator of BuildcraftAdditions
 
--Adds config option for  Tool Models
+***
+####Version 1.9.0
+**Changes**
+- Calculator Locators now produce 500rf/t at their smallest size.
+
+**Fixes**
+- Greenhouses: Not adding farmland on some blocks
+- Greenhouses: Voiding some items
+- Lanterns: Dropping Coal when placed inside
+- Sickle: Crashing on Pear Leaves
+
+***
+
+####Version 1.8.9
+**Fixes**
+- Water Buckets Disappearing in Recipes/Tanks when Calculator is installed.
+- Machines can now take inputs properly
+- Flawless Greenhouse and Carbon Dioxide now connect properly to Stable Stone
+
+**Changes**
+- Greenhouse textures
+- Carbon Dioxide Generator Texture
+- Crank model
+- Fuel textures
+
+***
+
+####Version 1.8.8
+- Adds MineTweaker thanks to AEnterprise the creator of BuildcraftAdditions
+- Adds config option for  Tool Models
+
+***
 
 ####Version 1.8.7
--Fixes Servers Crashing at Startup. Sorry everyone :(
+- Fixes Servers Crashing at Startup. Sorry everyone :(
+- Conductor Mast produces more power.
 
--Conductor Mast produces more power.
+***
 
 ####Version 1.8.6
--Added support for AgriCraft Crops!
+- Added support for AgriCraft Crops!
+- Added loads of types of Stable Stone!
 
--Added loads of types of Stable Stone!
+***
 
 ####Version 1.8.5
 PLEASE DELETE ALL CONFIG FILES!!!!!
@@ -74,18 +105,26 @@ Recipes have been changed to make some things harder e.g. Atomic Multiplier, Wea
 
 -More random fixes
 
+***
+
 ####Version 1.8.4
 -Added Teleporters!!
 
 -Bug fixes
 
+***
+
 ####Version 1.8.3
 
 -More fixes
 
+***
+
 ####Version 1.8.2
 
 -Bug fixes
+
+***
 
 ####Version 1.8.1
 -Fixes wierd Calculator glitches...hopefully :)
@@ -95,17 +134,29 @@ Recipes have been changed to make some things harder e.g. Atomic Multiplier, Wea
 -Fixes Storage Module not opening.
 
 -You can not shift-right click recipes in Calculators with NEI
+
+***
+
 ####Version 1.8.0
 -Fixed crash when crafting with Calculators, in old versions of JAVA
+
+***
+
 ####Version 1.7.7s
 -More final fixes
 -If your making  a mod-pack use this version instead of 1.7.7 as it is by far the most stable.
+
+***
+
 ####Version 1.7.7
 -Final Fixes
 
 -Conductor Mast Rendering
 
 -Dynamic Calculator Recipes
+
+***
+
 ####Version 1.7.6
 -Visual overhaul on Extraction Chambers
 
@@ -118,6 +169,8 @@ Recipes have been changed to make some things harder e.g. Atomic Multiplier, Wea
 -Disabled Research Chamber - It will return, but it cause a lot of problems
 
 -Loads of fixes
+
+***
 
 ####Version 1.7.5
 -Added Flux Controller
@@ -140,6 +193,8 @@ Recipes have been changed to make some things harder e.g. Atomic Multiplier, Wea
 
 -Moving stack glitches with Calculators
 
+***
+
 ####Version 1.7.4
 Updated to version 1.7.4!
 
@@ -149,13 +204,14 @@ Updated to version 1.7.4!
 
 -Calculator Locators can now be bigger!!!
 
+***
+
 ####Version 1.7.3
 Loads of bug fixes. Special thanks to "DrWhoCares" for pointing so many out.
 
 Some remain unfixed but all major bugs have been fixed.
 
  
-
 -Crash when looking up recipes for Atomic Multiplier
 
 -Crash when looking up recipes in Atomic Calculator
@@ -192,16 +248,26 @@ Some remain unfixed but all major bugs have been fixed.
 
 -End Diamonds now stack to 16 items like Ender Pearls.
 
+***
+
 ####Version 1.7.2
 Removed
+
+***
+
 ####Version 1.7.1
 Removed
+
+***
+
 ####Version 1.7.0
 Added config for Data Watcher to avoid ID conflicts.
 
 Major fixes to some containers.
 
 Other minor bugs
+
+***
 
 ####Version 1.6.9
 -NEW RESEARCH SYSTEM
@@ -230,6 +296,8 @@ Other minor bugs
 
 -Some minor bug fixes
 
+***
+
 ####Version 1.6.8
 -Fixed moving stacks glitches in Calculators
 
@@ -247,6 +315,8 @@ Other minor bugs
 
 -More recipes in all the Calculators!
 
+***
+
 ####Version 1.6.7
 -Added Storage Chamber (for storing circuits which have been analysed in Analysing Chamber)
 
@@ -260,6 +330,8 @@ Other minor bugs
 
 -Fixed NEI Filter glitch
 
+***
+
 ####Version 1.6.6
 -Properly fixed server crash on Right Clicking Calculators.
 
@@ -267,10 +339,14 @@ Other minor bugs
 
 -Fixed Circuits not containing any items/energy or having stability.
 
+***
+
 ####Version 1.6.5
 -Fixed server crashes on right clicking all Calculators
 
 -Calculator Locator beam now stops when it hits a solid block.
+
+***
 
 ####Version 1.6.4
 -Fixed Flawless Calculator crash on open.
@@ -278,6 +354,8 @@ Other minor bugs
 -Fixed placement of percentage bars on Flawless Greenhouse
 
 -Fixed Nutrition Module spamming.
+
+***
 
 ####Version 1.6.3
 -Locator now has a massive beam effect.
@@ -290,13 +368,19 @@ Other minor bugs
 
 -Attempted fix at the reported stack moving glitch in calculators 
 
+***
+
 ####Version 1.6.2
 -HOT FIX - Scientific Calculator Recipes not working
+
+***
 
 ####Version 1.6.1
 -Crash on start up (for servers) Conductor Mast
 
 -Greenhouse Crashes
+
+***
 
 ####Version 1.6.0
 -Changed loads of Block Textures
@@ -311,9 +395,13 @@ Other minor bugs
 
 -Cleaned up WAILA Integration
 
+***
+
 ####Version 1.5.99
 
 -HOT FIX - Remaining IC2 issues found and fixed, fingers crossed.
+
+***
 
 ####Version 1.5.9
 -Blocks not exporting
@@ -332,11 +420,17 @@ Other minor bugs
 
 -Redone all Machine Operation (Smoother progress bars)
 
+***
+
 ####Version 1.5.8
 -Fixed all known bugs with Industrial Craft integration, please tell if there are any left.
 
+***
+
 ####Version 1.5.7
 -Crashing without IC2 Installed
+
+***
 
 ####Version 1.5.6
 -Generators use EU
@@ -347,8 +441,12 @@ Other minor bugs
 
 -Added Advanced Power Cube
 
+***
+
 ####Version 1.5.5b
 -Deleted - Due to major bug
+
+***
 
 ####Version 1.5.4b
 -Fixed Calculator Locator Crash
@@ -356,6 +454,8 @@ Other minor bugs
 -Fixed Hand-Cranked Generator Crash
 
 -Fixed the chance of bone meal crashes
+
+***
 
 ####Version 1.5.3b
 
@@ -385,6 +485,8 @@ Other minor bugs
 
 -Pear Sapling Recipe Fixed
 
+***
+
 ####Version 1.5.2
 -Major crash with Extraction Chamber on right click (on servers only)
 
@@ -393,6 +495,8 @@ Other minor bugs
 -Added Precision Chamber (for those wanting speed/energy circuits)
 
 -Lag Reduction
+
+***
 
 ####Version 1.5.1
 -Locator Module crashes game when right clicked.
@@ -423,6 +527,8 @@ Other minor bugs
 
 -Recipes in Info Calculator glitch
 
+***
+
 ####Version 1.5
 -Added Info Calculator
 
@@ -436,6 +542,8 @@ Other minor bugs
 
 -Lots and Lots of Bug Fixes
 
+***
+
 ####Version 1.4
 -Added Energy and Speed Upgrades for machines (Right click the machine you want to add it to. When the block is broken they will drop.)
 
@@ -444,6 +552,8 @@ Other minor bugs
 -Fixed Starch Extractor not visually connecting
 
 -Fixed other bugs
+
+***
 
 ####Version 1.3
 -All important Blocks/Items have usage info on NEI (Press U on items/blocks to see their use!)
@@ -460,12 +570,16 @@ Other minor bugs
 
 -Fixed Calculator Plug Container Glitch
 
+***
+
 ####Version 1.2
 -Fixes All Known Bugs
 
 -Changes Calculator Locator GUI
 
 -Adds Particle Effects to the Machines.
+
+***
 
 ####Version 1.1/1.0
 -Unknown/Unreleased
