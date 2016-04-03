@@ -1,5 +1,8 @@
 ![](http://i.imgur.com/nsMdVp4.png)
-###Usage
-Electric Furnace, uses 1000RF per use.
 
-Compatible with [Energy & Speed Upgrades](https://github.com/SonarSonic/Calculator/wiki/Circuits#speed-upgrades).
+
+**Electric Furnace:** uses 1000 RF per use.
+
+**Upgradable:** It is compatible with [Energy & Speed Upgrades](https://github.com/SonarSonic/Calculator/wiki/Circuits#speed-upgrades).
+
+**Automation:** Like most Calculator Machines the Reinforced Furnace has reconfigurable sides which can be changed by right-clicking the side with a Wrench. It has two configurations (Input and Output).
