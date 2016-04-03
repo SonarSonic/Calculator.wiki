@@ -1,6 +1,6 @@
 ![](http://i.imgur.com/ZzXnWPd.png)
 ##Restoration Chamber
-**Operation:** RF Powered Cleaning Machine which uses 1000 RF per item. It is used for cleaning dirty circuits.
+**Operation:** RF Powered Cleaning Machine which uses 5000 RF per item. It is used for cleaning dirty circuits.
 
 **Upgradable:** It is compatible with [Energy & Speed Upgrades](https://github.com/SonarSonic/Calculator/wiki/Circuits#speed-upgrades).
 
