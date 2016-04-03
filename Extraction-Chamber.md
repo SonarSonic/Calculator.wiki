@@ -1,6 +1,7 @@
 ![](http://i.imgur.com/FEmDX5g.png)
-###Usage
+##Extraction Chamber
+**Operation:** RF Powered Extractor which uses 1000 RF per item. It is used for obtaining Dirt/Damaged circuits from Dirt/Stone. It has a random probability of returning a circuit.
 
-A separator with 1 input slot and 2 output slots.
+**Upgradable:** It is compatible with [Energy & Speed Upgrades](https://github.com/SonarSonic/Calculator/wiki/Circuits#speed-upgrades).
 
-Dirty/Damaged circuits can be extracted from Dirt/Stone.
+**Automation:** Like most Calculator Machines the Reinforced Furnace has reconfigurable sides which can be changed by right-clicking the side with a Wrench. It has two configurations (Input and Output).
