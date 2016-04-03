@@ -1,5 +1,7 @@
 ![](http://i.imgur.com/ZzXnWPd.png)
-###Usage
-A cleaner with 1 input slot and 1 output for the product once cleaned.
+##Restoration Chamber
+**Operation:** RF Powered Cleaning Machine which uses 1000 RF per item. It is used for cleaning dirty circuits.
 
-These are used to clean dirty circuits received from the Extraction Chamber. 
+**Upgradable:** It is compatible with [Energy & Speed Upgrades](https://github.com/SonarSonic/Calculator/wiki/Circuits#speed-upgrades).
+
+**Automation:** Like most Calculator Machines the Reinforced Furnace has reconfigurable sides which can be changed by right-clicking the side with a Wrench. It has two configurations (Input and Output).
