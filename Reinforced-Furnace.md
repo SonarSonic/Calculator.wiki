@@ -1,7 +1,7 @@
 ![](http://i.imgur.com/nsMdVp4.png)
 
-
-**Electric Furnace:** uses 1000 RF per use.
+##Reinforced Furnace
+**Operation:** RF Powered Furnace which uses 1000 RF per use.
 
 **Upgradable:** It is compatible with [Energy & Speed Upgrades](https://github.com/SonarSonic/Calculator/wiki/Circuits#speed-upgrades).
 
