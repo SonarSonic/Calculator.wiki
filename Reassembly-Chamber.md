@@ -1,5 +1,7 @@
 ![](http://i.imgur.com/uQ30M4a.png)
-###Usage
-A fixing station with 1 input slot and 1 output for the product once fixed.
+##Reassembly Chamber
+**Operation:** RF Powered Reassembling Machine which uses 1000 RF per item. It is used for fixing damaged circuits.
 
-These are used to fix damaged circuits received from the Extraction Chamber. 
+**Upgradable:** It is compatible with [Energy & Speed Upgrades](https://github.com/SonarSonic/Calculator/wiki/Circuits#speed-upgrades).
+
+**Automation:** Like most Calculator Machines the Reinforced Furnace has reconfigurable sides which can be changed by right-clicking the side with a Wrench. It has two configurations (Input and Output).
