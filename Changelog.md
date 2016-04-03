@@ -1,5 +1,26 @@
 
 ***
+####Version 1.9.2
+- HOT FIX
+
+- Fixes AE2 Crash
+
+***
+
+####Version 1.9.1
+CALCULATOR NOW REQUIRES SONAR CORE!
+
+**Additions**
+- Stairs and Fences for Reinforced Stone, Reinforced Stone Bricks, Reinforced Dirt and Reinforced Dirt Bricks
+
+**Changes**
+- Storage Chambers now interact with AE2 Storage Buses
+- Analysed Circuits are now labelled
+
+**Fixes**
+- General optimising
+
+***
 ####Version 1.9.0
 **Changes**
 - Calculator Locators now produce 500rf/t at their smallest size.
