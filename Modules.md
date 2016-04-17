@@ -33,13 +33,13 @@ Stores both Health and Hunger Points! However, it doesn't require shift clicking
 #####Basic Terrain Module
 <img src="http://i.imgur.com/qO3ifCv.png" width="300px" height="300px" />
 
-Makes landscaping easier by removing the need to take out the block you want to replace. Instead just right click and replace. It can replace stone, grass and dirt, and be changed into either of them. You can change which mode it’s in by shift-clicking.
+Makes landscaping easier by removing the need to take out the block you want to replace. Instead just right click and replace. It can replace stone, grass and dirt, and be changed into either of them. You can change which mode it’s in by shift-clicking. It uses 1 RF per switch, it can be charged in the Power Cube.
 
 
 #####Advanced Terrain Module
 <img src="http://i.imgur.com/lMunh35.png" width="300px" height="300px" />
 
-Makes landscaping easier by removing the need to take out the block you want to replace. Instead just right click and replace. It can replace stone, grass, dirt, gravel, sand and cobblestone and can be changed into either of them. You can change which mode it’s in by shift-clicking.
+Makes landscaping easier by removing the need to take out the block you want to replace. Instead just right click and replace. It can replace stone, grass, dirt, gravel, sand and cobblestone and can be changed into either of them. You can change which mode it’s in by shift-clicking. It uses 1 RF per switch, it can be charged in the Power Cube.
 
 ###Misc
 #####Storage Module
