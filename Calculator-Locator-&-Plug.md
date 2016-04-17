@@ -7,7 +7,7 @@ A multi-block structure that needs multiple Calculator Plugs, a Calculator Locat
 
 When the Locator is operational it will turn from Red to Green.
 
-For power it extracts the world's own power (see World Theory), which can result in dangerous side effects. To avoid these side effects the Plugs need to contain stable circuits (look at the Circuit Extraction tab). The more stable the Locator is, the more power it will output. 
+For power it extracts the world's own power (see World Theory), which can result in dangerous side effects (big explosions).To avoid these side effects the Plugs need to contain stable circuits (look at the Circuit Extraction tab). The more stable the Locator is, the more power it will output. At 100% stability no side effects will occur.
 
 Energy is extracted from the bottom of the Calculator Locator block (there is no Stable Stone required underneath it for the multi-block).
 
