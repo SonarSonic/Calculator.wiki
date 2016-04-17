@@ -23,11 +23,9 @@
 ###Wrench
 ![](http://i.imgur.com/JHw3NAS.png)
 
--Right clicking on certain machines will change the slot they give access too.
-
--Used to drop machine blocks quickly.
-
--Has no durability
+- **Right click:** allows you to change the side configuration of certain machines therefore changing the inventory slots which can be assessed.
+- **Shift Right Click:** allows you to drop Calculator blocks instantly
+- **Note:** the wrench has no durability.
 
 ###Sickle
 ![](http://i.imgur.com/th9IZXn.png)
