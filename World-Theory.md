@@ -1,6 +1,6 @@
 **Lucius Calculus**
 
-Two thousand years ago, not actually that far away, in fact right here. One man unearthed a strange [Circuit](https://github.com/SonarSonic/Calculator/wiki/Circuits#extracted-circuits) in his Garden, his name was Lucius Calculus. Technology at the time was non existent and he was incredible puzzled. After cleaning the artefact he noticed it's strange properties, he found that upon touching some parts he received a shock later to be known as the Electric Shock.
+Two thousand years ago, not actually that far away, in fact right here. One man unearthed a strange [Circuit](https://github.com/SonarSonic/Calculator/wiki/Circuits#extracted-circuits) in his Garden, his name was Lucius Calculus. Technology at the time was non existent and he was incredible puzzled. After cleaning the artefact he noticed its strange properties, he found that upon touching some parts he received a shock later to be known as the Electric Shock.
 ![](http://i.imgur.com/8JPFabE.png)
 
 After many years of searching for circuits across the Overworld Calculus managed to find 14 distinct types of circuit. He researched each one diligently and recorded its individual properties. Upon collating his findings he coined 'World Theory'.
