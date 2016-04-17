@@ -7,8 +7,9 @@ Output of Extraction Chamber (Dirt), and Precision Chamber (Redstone, Lapis, Sou
 Used in: Can be thrown to blind entities, or used on Dirt to create Farmland by right clicking
 ###Grenades
 ![](http://i.imgur.com/vPpeP2q.png)
-#####Baby Grenade & Grenade 
-Be careful right click throws them!
+#####Baby Grenade & Grenade
+- **Usage:** Be careful! Right click throws them!
+- **Explosion Size:** the Baby Grenade has an effective radius of 1 block, whereas the Grenade has a radius of 5 blocks.
 
 ###Fuels
 #####Coal Dust
