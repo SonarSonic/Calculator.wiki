@@ -5,4 +5,4 @@
 
 **Upgradable:** It is compatible with [Void Upgrades](https://github.com/SonarSonic/Calculator/wiki/Circuits#void-upgrades). These will destroy useless items and prevent you from having to sort them.
 
-**Automation:** Like most Calculator Machines the Analysing Chamber has reconfigurable sides which can be changed by right-clicking the side with a Wrench. It has two configurations (Input and Output).
+**Automation:** Like most Calculator Machines the Analysing Chamber has reconfigurable sides which can be changed by right-clicking the side with a Wrench. It has two configurations (Input and Output, Green is for Circuits and Red is for the Items Extracted).
