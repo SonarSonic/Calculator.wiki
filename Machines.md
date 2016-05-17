@@ -15,6 +15,7 @@ Most machines can have item import/export automated. The colours of each GUI slo
 * [Stone Separator](https://github.com/SonarSonic/Calculator/wiki/Stone-Separator)
 * [Hunger Processor](https://github.com/SonarSonic/Calculator/wiki/Hunger-Processor)
 * [Basic & Advanced Greenhouse](https://github.com/SonarSonic/Calculator/wiki/Basic-&-Advanced-Greenhouse)
+* [Assimilators](https://github.com/SonarSonic/Calculator/wiki/Assimilators)
 
 ####Advanced Machines
 * [Advanced Power Cube](https://github.com/SonarSonic/Calculator/wiki/Advanced-Power-Cube)
@@ -34,7 +35,6 @@ Most machines can have item import/export automated. The colours of each GUI slo
 * [Analysing Chamber](https://github.com/SonarSonic/Calculator/wiki/Analysing-Chamber)
 * [Storage Chamber](https://github.com/SonarSonic/Calculator/wiki/Storage-Chamber)
 * [Research Chamber](https://github.com/SonarSonic/Calculator/wiki/Research-Chamber)
-* [Assimilators](https://github.com/SonarSonic/Calculator/wiki/Assimilators)
 
 ####Redstone Flux Tools
 * [Flux Point](https://github.com/SonarSonic/Calculator/wiki/Flux-Point)
