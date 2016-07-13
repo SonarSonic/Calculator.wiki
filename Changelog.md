@@ -1,8 +1,145 @@
+***
+## 1.9.0/1.10.X Versions
+***
+####Version 3.0.3
+**Additions**
+- Added Conductor Mast, Weather Station, Transmitter and Scarecrow (returning features)
+- Ability to view approximate RF per tick and RF per strike for the Conductor Mast
+
+**Fixes**
+- Fixes Crash with all Extractors
+- Fixes Calculator Plug and Calculator Locator not rendering their proper states
+
+***
+
+####Version 3.0.2
+-Added TESLA SUPPORT for all Items and Machines
+
+***
+
+####Version 3.0.1
+**Additions**
+- Added buttons to Basic and Advanced Greenhouses to rebuild and demolish them. 
+
+**Fixes**
+- Fixed JEI Integration
+- Fixed Basic & Advanced Greenhouses building incorrectly.
+- Fixed Carbon Dioxide Generator function
+
+***
+
+####Version 3.0.0
+- Direct Port from 1.8.9
+
+***
+## 1.8.9 Versions (No longer supported)
+***
+####Version 2.0.1
+- Ported all changes seen in last 1.7.10 versions
+
+***
+####Version 2.0.0
+**Additions**
+- Added JEI integration for all Calculators and most standard machines 
+- Added Fabrication Chamber - used for Fabricating items from Circuits 
+- Added Warp Module - Provides the function of Home Teleport on the Flawless Calculator
+- Added Jump Module - Allows you to teleport where the cursor is pointing (uses some power)
+- Added Reinforced Chest - Allows to store 4x more than a normal chest in stacks of 256. 
+- Added Tanzanite and Amethyst Piping - (Currently not working though) 
+- Added Flawless Assembly (no crafting recipe or use yet)
+- Added Transfer Upgrade - Allows for instant transfer from a machine to another.
+
+**Changes**
+- Flawless Calculator has a new interface for switching modes
+- Info Calculator has a new GUI and loads more information on each item.
+- Large portions of the code have been rewritten, as a result this version will be less server intense and more efficient in general, but more bugs will have arisen.
+
+***
+## 1.7.10 Versions (No longer supported)
+***
+####Version 1.9.11
+**Additions**
+- Added mode to the Flux Controller to charge only your hotbar when in transmitter mode
+- Added config options for Energy Requirements and Speed of all the machines.
+- Added Machine Stats tabs to machines on their GUI but also on their Tool Tip
+- Right-clicking a Calculator Plug with a stable circuit will automatically insert it.
+
+
+**Changes**
+- The Calculator Locator & The Conductor Mast now generate 4x more power
+- Changes to how Energy and Speed Upgrade effect the speed of machines
+- Changes to all machine speeds/energy usage. 
+- The following recipes have been changed...
+
+Calculator Assembly x8 = Cobblestone x5 & Stone Buttons x4
+Advanced Assembly x4 = Calculator Assembly x4 & Enriched Gold Ingot x4 & Reinforced Iron Ingot x1
+Atomic Module x4 = Calculator Assembly x4 & Small Tanzanite x4 & Diamond x1
+Algorithm Seperator = Reinforced Iron Blocks x4 & Stone Seperator x2 & Power Cube x2 & Diamond x1
+
+**Fixes**
+- Fixes duplicating glitch with Wrench and Matter Overdrive machine
+- Fixes Weather Stations not connecting to Conductor Masts at some distances
+- Fixes Precision Chamber Recipes (MineWitherMC)
+- Fixed Calculator Locators not updating their energy
+
+- Probably some other things I've forgotten
+ 
+***
+####Version 1.9.10
+-Fixes Redstone Ingot Recipes
+-Fixes placing Calculators inside Calculators
+
+***
+####Version 1.9.9
+**Fixes**
+- Purified Obsidian is indestructible again
+- Algorithm Assimilators will output from Diamond and Pear trees again.
+- Chambers will update their animation without the GUI being opened.
+- The leaves can no longer be duped
+- Right clicking Tanzanite/Amethyst leaves with Health/Hunger Module will no longer let you go above 1000
+- You won't lose your bucket when using lava as fuel in Starch/Glowstone/Redstone Extractors
+- Flux Plugs/Points will connect to Ender IO things properly.
+- Redstone can no longer be duped with Algorithm Separator.
+
+***
+####Version 1.9.8
+-Fixes recipes disappearing
+
+***
+####Version 1.9.7
+-HOT FIX for Greenhouses voiding items
+
+***
+####Version 1.9.6
+-Changed to new inventory handling
+
+***
+####Version 1.9.5
+-Attempted Hot Fix for crash when placing machines
+
+***
+####Version 1.9.4
+**Changes**
+- Complete Overhaul of my Syncing System, expect better performance on servers.
+- Better integration with Practical Logistics
+- Fixes Server Spam from Advanced Power Cube
+- Some more Bug Fixes
+
+ 
+***
+####Version 1.9.3
+
+**Changes**
+- Requires Latest Sonar Core 0.0.4 due to changes to Inventory Management.
+
+**Fixes**
+- Amethyst & Tanzanite Recipes
+- Advanced Greenhouse Requirements
+- Greenhouses Waila Updates Properly 
 
 ***
 ####Version 1.9.2
 - HOT FIX
-
 - Fixes AE2 Crash
 
 ***
@@ -79,81 +216,57 @@ Recipes have been changed to make some things harder e.g. Atomic Multiplier, Wea
 **Additions**
 
 -Added Stone Assimilator
-
 -Added Algorithm Assimilator
-
 -Added Config for Scarecrow and Weather Controller 
 
 
 **Changes**
 
 -Config: changed config folder name from "CalculatorMod" to "calculator"
-
 -Machines: Require 5x more power
-
 -Tree leaves: Now grow back, when a tree is planted nothing is grown.
-
 -Diamond Tree: Now harvests Flawless Diamonds and Weakened Diamonds but no regular diamonds.
-
 -Diamond Sapling: Can only be planted on End Diamond Block which becomes grass when grown.
-
 -Flawless Calculator: Can hold more power
-
 -Flawless Calculator: Requires power to Teleport
-
 -Flawless Calculator: Requires more power to throw grenades
-
 -Health Processor: Most items now create half as much health points.
-
 -Calculator Locator: Generates 5x less power
-
 -Conductor Mast: Generates 5x less power
-
 -Greenhouses: Require 3x more power
-
 -Atomic Multiplier: Now requires 1.5 billion RF
-
 -Atomic Multiplier: Recipe is much much harder
-
 -Weather Controller: Now requires 250000RF per operation as default
-
 -Weather Controller: Requires Nether Star to craft
 
 
 **Fixes**
 
 -Flawless Calculator: Teleport derpyness
-
 -More random fixes
 
 ***
 
 ####Version 1.8.4
 -Added Teleporters!!
-
 -Bug fixes
 
 ***
 
 ####Version 1.8.3
-
 -More fixes
 
 ***
 
 ####Version 1.8.2
-
 -Bug fixes
 
 ***
 
 ####Version 1.8.1
 -Fixes wierd Calculator glitches...hopefully :)
-
 -Fixes problems with Crafting Calculator
-
 -Fixes Storage Module not opening.
-
 -You can not shift-right click recipes in Calculators with NEI
 
 ***
@@ -180,32 +293,21 @@ Recipes have been changed to make some things harder e.g. Atomic Multiplier, Wea
 
 ####Version 1.7.6
 -Visual overhaul on Extraction Chambers
-
 -Added Magnetic Flux - Magnetising items on the ground!
-
 -Added Docking Station - For auto crafting Calculator Recipes!
-
 -Added Fences
-
 -Disabled Research Chamber - It will return, but it cause a lot of problems
-
 -Loads of fixes
 
 ***
 
 ####Version 1.7.5
 -Added Flux Controller
-
 -Added Flux Plug
-
 -Added Flux Point
-
 -Added Rain Sensor
-
 -Added Weather Controller
-
 -Added Fences for all the woods.
-
 -Fixed Storage Chamber Glitch & Incompatibility with Thermal Dynamics
 
 -Fixed progress bar glitch.
