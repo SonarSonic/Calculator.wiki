@@ -1,6 +1,21 @@
 ***
 ## 1.9.4/1.10.X Versions
 ***
+####Version 3.0.4
+
+**Fixes**
+- Machines pausing all the time, caused by high redstone sensitivity
+- Fixed Crash with Storage Chamber
+- Diamond Sapling can be planted on End Diamond only, again.
+- Storage Module can be used again
+- Axe Attack Speeds have been decreased.
+- Rain Sensor & Weather Controller not rendering properly.
+- Fabrication Chamber item rendering
+
+**Additions**
+- Transfer Upgrade now has a crafting Recipe
+- Added Progress Bar to the Fabrication Chamber
+
 ####Version 3.0.3
 **Additions**
 - Added Conductor Mast, Weather Station, Transmitter and Scarecrow (returning features)
