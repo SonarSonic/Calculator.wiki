@@ -4,7 +4,7 @@
 * [Downloads](http://minecraft.curseforge.com/mc-mods/225104-calculator/files)
 * [World Theory](https://github.com/SonarSonic/Calculator/wiki/World-Theory)
 * [Screenshots](https://github.com/SonarSonic/Calculator/wiki/Screenshots)
-* [Change Logs](https://github.com/SonarSonic/Calculator/wiki/Changelog)
+* [Change Logs](https://github.com/SonarSonic/Calculator/wiki/Change-Logs)
 * [Integration and APIs](https://github.com/SonarSonic/Calculator/wiki/Integration-and-APIs)
 
 
