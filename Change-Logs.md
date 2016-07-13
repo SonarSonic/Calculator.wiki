@@ -16,6 +16,8 @@
 - Transfer Upgrade now has a crafting Recipe
 - Added Progress Bar to the Fabrication Chamber
 
+***
+
 ####Version 3.0.3
 **Additions**
 - Added Conductor Mast, Weather Station, Transmitter and Scarecrow (returning features)
