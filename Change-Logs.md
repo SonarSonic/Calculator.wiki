@@ -1,6 +1,12 @@
 ***
 ## 1.9.4/1.10.X Versions
 ***
+####Version 3.0.5
+- HOT FIX for Machines not running.
+
+
+***
+
 ####Version 3.0.4
 
 **Fixes**
@@ -15,6 +21,7 @@
 **Additions**
 - Transfer Upgrade now has a crafting Recipe
 - Added Progress Bar to the Fabrication Chamber
+- JEI Support for the Conductor Mast
 
 ***
 
