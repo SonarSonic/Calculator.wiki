@@ -18,11 +18,11 @@ Obtained by: Growing Prunae Seeds in an Advanced Greenhouse or higher.
 Used in: Making Enriched Coal.
 #####Enriched Coal
 Burn Time: 5000.
-Obtained by: Combining two Coal Dust in a Calculator.
-Used in: Making Controlled Fuel.
+Obtained by: Combining two Coal Dust or Coal and Redstone Dust in a Calculator.
+Used in: Making Controlled Fuel and Purified Coal.
 #####Purified Coal
 Burn Time: 10,000.
-Obtained by: Combining Coal and an Enriched Gold Ingot in a Scientific Calculator.
+Obtained by: Combining Enriched Coal and an Enriched Gold Ingot in a Scientific Calculator.
 Used in: Making Energy Modules.
 #####Fire Coal
 Burn Time: 25,000.
