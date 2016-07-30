@@ -1,9 +1,48 @@
 ***
 ## 1.9.4/1.10.X Versions
 ***
+
+####Version 3.0.8
+**Fixes**
+- Fixed Basic Greenhouse GUI positioning
+- Fixed Magnetic Flux Renderering, Magnet doesn't spin for now
+- Fixed crash with Leaves on 1.10 versions.
+- Fixed Obsidian Key being unable to drop Purified Obsidian
+- Fixed Purified Obsidian being destroyed by the Wither
+- Fixed Calculators not using energy when crafting
+- Fixed Calculators "bobbing" when closed.
+- Fixed Client Crash when throwing Small Stones / Soil
+- Fixed Client Crash when using some modules on the Flawless Calculator
+- Fixed the Throw Direction of Small Stones and Soil
+- Fixed Conductor Mast not exporting its enery
+- Fixed Basic Greenhouse not taking energy from items
+
+**Additions**
+- Added Ore Dict compatibility for Amethyst/Tanzanite in recipes
+
+***
+
+####Version 3.0.7
+**Fixes**
+- Fixed crash when placing Greenhouses
+- Fixed crash when placing/destroying Hand Cranked Generators
+- Fixed Gas Lanterns/Generators using fuel endlessly
+
+- Added JEI support for the Fabrication Chamber
+
+***
+####Version 3.0.6
+**Fixes**
+- Fixed Client crash when throwing Grenades
+- Fixed Rain Sensor not emitting a redstone signal
+- Fixed Leaves not growing Amethyst, Tanzanite etc.
+- Fixed JEI 'Show Recipes' not showing up for some machines
+- Added each Recipe's Crafting Item to JEI
+
+***
+
 ####Version 3.0.5
 - HOT FIX for Machines not running.
-
 
 ***
 
