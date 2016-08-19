@@ -25,7 +25,15 @@ There is now an Calculator API for developers! It gives you the ability to add C
 
 **AlgorithmSeparator** = 'algorithmSeparator' - requires 1 input and 2 outputs
 
+**Extraction Chamber** = 'extractionChamber' - requires 1 input and 2 outputs
 
+**Restoration Chamber** = 'restorationChamber' - requires 1 input and 1 output
+
+**Reassembly Chamber** = 'reassemblyChamber' - requires 1 input and 1 output
+
+**Precision Chamber** = 'precisionChamber' - requires 1 input and 2 outputs
+
+**Processing Chamber** = 'processingChamber' - requires 1 input and 1 output
 
 ###Not Enough Items
 Every recipe in the mod is integrated with NEI
