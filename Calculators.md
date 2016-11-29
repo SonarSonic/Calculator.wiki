@@ -15,11 +15,6 @@ Requires energy to function. Portable crafting table that uses energy when you t
 
 Requires energy to function. Adds two items together and loses energy when you take the result. It has over 200 hidden recipes, which can be unlocked using a [Research Chamber](https://github.com/SonarSonic/Calculator/wiki/Research-Chamber). It is required to reach the next stage. It can be charged in devices like a Power Cube.
 
-###EMI Calculator
-<img src="http://i.imgur.com/SeRjHPp.png" width="300px" height="300px" />
-
-Equated Monthly Installment (EMI) calculator, helps you understand the regular EMIs applicable on your subscribed for loan. Use these flexible [online emi calculators](http://emicalculators.in/) to arrive at the EMI you are comfortable with. These calculators helps you to plan your borrowings ...
-
 ###Scientific Calculator
 <img src="http://i.imgur.com/SeRjHPp.png" width="300px" height="300px" />
 
