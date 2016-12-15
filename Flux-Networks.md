@@ -1,4 +1,4 @@
-### AN UPDATED VERSION OF FLUX NETWORKS CAN BE FOUND [HERE](https://mods.curse.com/mc-mods/minecraft/248020-flux-networks)
+### AN UPDATED VERSION OF FLUX NETWORKS CAN BE FOUND [HERE](https://minecraft.curseforge.com/projects/flux-networks)
 
 
 ![](http://i.imgur.com/6l3zaqV.png)
