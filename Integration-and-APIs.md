@@ -6,7 +6,7 @@ There is now an Calculator API for developers! It gives you the ability to add C
 
 -To edit recipes use **mods.calculator** followed by the recipe id (find the correct one below) followed by **'addRecipe'** to add a recipe or **'removeRecipe'** to remove one.
 
--To remove a recipe you have to list the ingredients of the recipe in question
+-To remove a recipe you have to list the OUTPUTS of the recipe in question
 
 
 ##### Recipe IDs
