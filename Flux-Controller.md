@@ -1,6 +1,6 @@
 ![](http://i.imgur.com/1uFSYJ2.png)
 
-###Usage
+### Usage
 
 -The Flux Controller is used for managing [Flux Networks](https://github.com/SonarSonic/Calculator/wiki/Flux-Networks). It gives you the ability to transfer Redstone Flux between dimensions and to wireless charge your inventory.
 
@@ -11,7 +11,7 @@
 
 -The controller has four main functions detailed below.
 
-###Receive Options
+### Receive Options
 
 Receive consists of five modes:
 
@@ -36,7 +36,7 @@ If Hyper-Surge is selected, the network will transfer at 4X the normal transfer 
 If God-Surge is selected, the network will transfer at 10X the normal transfer rate. Warning, this can cause power loss in the network. Just like Surge, this ignores Max Transfer settings.
 
 ***
-###Send Options
+### Send Options
 
 Send consists of three modes:
 
@@ -53,12 +53,12 @@ If Largest First is selected, the network will target the Flux Plug that can sen
 If Smallest First is selected, the network will target the Flux Plug that can send the least RF/t and uses it before any other Flux Plug. This continues down the line until you reach the Flux Plug that sends the most RF/t.
 
 ***
-###Transmitter Mode
+### Transmitter Mode
 
 When the transmitter mode is activated the Master of the flux controller will have their inventory wireless charged if you are using a Restricted Network shared users will also receive energy. This effect only happens while in the same dimension as the Flux Controller. Items are charged using the Flux Plugs connected to the same Network ID as the controller. Flux Plugs are selected according to previous options set (Send and Receive Modes). The controller can charge using both EU and RF.
 
 ***
-###Protection Options
+### Protection Options
 
 Protection consists of three modes:
 
@@ -74,7 +74,7 @@ Allows the owner and any shared users to connect to the network.
 
 ***
 
-###Gallery
+### Gallery
 
 ***Flux Controller GUI***
 
