@@ -1,5 +1,5 @@
 ![](http://i.imgur.com/ui3tHUh.png)
-###Usage
+### Usage
 -Used for quadrupling blocks/items.
 
 -This process requires 1.5 Billion RF* and seven circuits. 
