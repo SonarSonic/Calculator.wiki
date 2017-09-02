@@ -1,6 +1,6 @@
 ![](http://i.imgur.com/dc5hRED.png)
 
-###Usage
+### Usage
 Capable of storing vast amounts of Circuits!
 
 It can store one type at a time i.e. (Stable, Circuits, Dirty, Damaged)
