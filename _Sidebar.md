@@ -1,4 +1,4 @@
-###Calculator
+### Calculator
 * [Home](https://github.com/SonarSonic/Calculator/wiki)
 * [FAQ](https://github.com/SonarSonic/Calculator/wiki/FAQ)
 * [Downloads](http://minecraft.curseforge.com/mc-mods/225104-calculator/files)
@@ -8,7 +8,7 @@
 * [Integration and APIs](https://github.com/SonarSonic/Calculator/wiki/Integration-and-APIs)
 
 
-####Main
+#### Main
 * [Calculators](https://github.com/SonarSonic/Calculator/wiki/Calculators)
 * [Modules](https://github.com/SonarSonic/Calculator/wiki/Modules)
 * [Machines](https://github.com/SonarSonic/Calculator/wiki/Machines)
@@ -19,7 +19,7 @@
 * [Standard Blocks](https://github.com/SonarSonic/Calculator/wiki/Blocks)
 * [Flux Networks](https://github.com/SonarSonic/Calculator/wiki/Flux-Networks)
 
-####Blocks
+#### Blocks
 * [Scarecrow](https://github.com/SonarSonic/Calculator/wiki/Scarecrow)
 * [Lanterns](https://github.com/SonarSonic/Calculator/wiki/Lanterns)
 * [Rain Sensor](https://github.com/SonarSonic/Calculator/wiki/Rain-Sensor)
@@ -27,7 +27,7 @@
 * [Magnetic Flux](https://github.com/SonarSonic/Calculator/wiki/Magnetic-Flux)
 * [Calculator Screen](https://github.com/SonarSonic/Calculator/wiki/Calculator-Screen)
 
-####Standard Machines
+#### Standard Machines
 * [Atomic Calculator](https://github.com/SonarSonic/Calculator/wiki/Atomic-Calculator)
 * [Dynamic Calculator](https://github.com/SonarSonic/Calculator/wiki/Dynamic-Calculator)
 * [Power Cube](https://github.com/SonarSonic/Calculator/wiki/Power-Cube)
@@ -38,7 +38,7 @@
 * [Basic & Advanced Greenhouse](https://github.com/SonarSonic/Calculator/wiki/Basic-&-Advanced-Greenhouse)
 * [Assimilators](https://github.com/SonarSonic/Calculator/wiki/Assimilators)
 
-####Advanced Machines
+#### Advanced Machines
 * [Advanced Power Cube](https://github.com/SonarSonic/Calculator/wiki/Advanced-Power-Cube)
 * [Algorithm Separator](https://github.com/SonarSonic/Calculator/wiki/Algorithm-Separator)
 * [Health Processor](https://github.com/SonarSonic/Calculator/wiki/Health-Processor)
@@ -47,7 +47,7 @@
 * [Carbon Dioxide Generator](https://github.com/SonarSonic/Calculator/wiki/Carbon-Dioxide-Generator)
 * [Teleporters](https://github.com/SonarSonic/Calculator/wiki/Teleporters)
 
-####[Circuit Extraction Machines](https://github.com/SonarSonic/Calculator/wiki/Circuit-Extraction)
+#### [Circuit Extraction Machines](https://github.com/SonarSonic/Calculator/wiki/Circuit-Extraction)
 
 * [Extraction Chamber](https://github.com/SonarSonic/Calculator/wiki/Extraction-Chamber)
 * [Precision Chamber](https://github.com/SonarSonic/Calculator/wiki/Precision-Chamber)
@@ -58,7 +58,7 @@
 * [Storage Chamber](https://github.com/SonarSonic/Calculator/wiki/Storage-Chamber)
 * [Research Chamber](https://github.com/SonarSonic/Calculator/wiki/Research-Chamber)
 
-####Redstone Flux Tools
+#### Redstone Flux Tools
 * [Flux Point](https://github.com/SonarSonic/Calculator/wiki/Flux-Point)
 * [Flux Plug ](https://github.com/SonarSonic/Calculator/wiki/Flux-Plug)
 * [Flux Controller](https://github.com/SonarSonic/Calculator/wiki/Flux-Controller)
