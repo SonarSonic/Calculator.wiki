@@ -1,5 +1,5 @@
 ![](http://i.imgur.com/42mm5j5.png)
-###Usage
+### Usage
 
 -Allows you to receive energy from a [Flux Network](https://github.com/SonarSonic/Calculator/wiki/Flux-Networks)
 
@@ -8,7 +8,7 @@
 -The Flux Point will only send energy if its containing chunk is loaded.
 
 
-###GUI Explanation
+### GUI Explanation
 Network selection tab allows you to select/create/rename a Network
 
 **Priority** - Higher priority will mean the point receives energy before others in descending order of priority, this is useful for things like AE2 Systems which always require power.
