@@ -1,12 +1,12 @@
 ![](http://i.imgur.com/y8jZrEO.png)
-###Usage
+### Usage
 -Allows you to add energy to a [Flux Network](https://github.com/SonarSonic/Calculator/wiki/Flux-Networks)
 
 -You will need to connect to a Network to start sending power.
 
 -The Flux Plug will only send energy if its containing chunk is loaded.
 
-###GUI Explanation
+### GUI Explanation
 ![](http://i.imgur.com/FRAfVC5.png)
 
 **Transfer** = Current RF/T for the entire network and not just this Flux Plug
