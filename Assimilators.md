@@ -1,5 +1,5 @@
 ![](http://imgur.com/qQlLyWb.png)
-##Usage
+## Usage
 -Assimilators are used for automating the harvesting of Calculator Trees.
 
 -To work they must be placed next to the bottom log.
@@ -8,7 +8,7 @@
 
 -You can then create farms like above!
 
-###Stone Assimilator
+### Stone Assimilator
 ![](http://imgur.com/AQ1BbUa.png)
 
 -Used for harvesting Amethyst and Tanzanite Trees
@@ -19,7 +19,7 @@
 
 
 
-###Algorithm Assimilator
+### Algorithm Assimilator
 ![](http://imgur.com/TraWftC.png)
 
 -Used for harvesting Pear and Diamond Trees.
