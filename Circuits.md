@@ -1,31 +1,31 @@
-###Upgrades
-#####Speed Upgrades
+### Upgrades
+##### Speed Upgrades
 <img src="http://i.imgur.com/8gRSWAs.png" width="300px" height="300px" />
 
 Increases the operation speed of certain machines
 Installed with Right Click.
 Removed by removing the machine block.
 
-#####Energy Upgrades
+##### Energy Upgrades
 <img src="http://i.imgur.com/n01EYzS.png" width="300px" height="300px" />
 
-Increases the energy consumption of certain machines
+Decreases the energy consumption of certain machines
 Installed with Right Click.
 Removed by removing the machine block.
 
-#####Void Upgrades
+##### Void Upgrades
 <img src="http://i.imgur.com/j9oJQEH.png" width="300px" height="300px" />
 
 Used with [Analysing Chamber](https://github.com/SonarSonic/Calculator/wiki/Analysing-Chamber).
 Once installed it will destroy all useless items which have been extracted from the [Analysing Chamber](https://github.com/SonarSonic/Calculator/wiki/Analysing-Chamber)
 
 
-###Extracted Circuits
+### Extracted Circuits
 ![](http://i.imgur.com/8QA6UOn.png)
-#####Dirty/Damaged Circuits
+##### Dirty/Damaged Circuits
 Obtained by using the [Extraction Chamber](https://github.com/SonarSonic/Calculator/wiki/Extraction-Chamber) or [Precision Chamber](https://github.com/SonarSonic/Calculator/wiki/Precision-Chamber).
 They have no use other than to get Clean/Fixed Circuits.
-#####Circuits
+##### Circuits
 Circuits have four different storages: Items, Energy, Stability, and recipes.
 
 **Items:** Circuits can contain anything from 0 to 6 items. Diamonds/Emeralds/Nether Stars are among the many things which can be found in circuits. They can only be removed by an [Analysing Chamber](https://github.com/SonarSonic/Calculator/wiki/Analysing-Chamber)
