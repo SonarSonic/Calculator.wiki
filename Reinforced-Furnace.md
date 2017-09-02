@@ -1,6 +1,6 @@
 ![](http://i.imgur.com/nsMdVp4.png)
 
-##Reinforced Furnace
+## Reinforced Furnace
 **Operation:** RF Powered Furnace which uses 500 RF and takes 200 ticks per item
 
 **Upgradable:** It is compatible with [Energy & Speed Upgrades](https://github.com/SonarSonic/Calculator/wiki/Circuits#speed-upgrades).
