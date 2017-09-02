@@ -1,5 +1,5 @@
 ![](http://i.imgur.com/ZzXnWPd.png)
-##Restoration Chamber
+## Restoration Chamber
 **Operation:** RF Powered Cleaning Machine which uses 1000 RF and 1000 ticks per item. It is used for cleaning dirty circuits.
 
 **Upgradable:** It is compatible with [Energy & Speed Upgrades](https://github.com/SonarSonic/Calculator/wiki/Circuits#speed-upgrades).
