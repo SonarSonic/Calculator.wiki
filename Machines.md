@@ -6,7 +6,7 @@ Most machines require energy to run you can use either RF or EU. They can be fil
 ##### Automation
 Most machines can have item import/export automated. The colours of each GUI slot refers to the side of the block which that slot can be accessed from. See the [Wrench](https://github.com/SonarSonic/Calculator/wiki/Tools#wrench)
 
-####Standard Machines
+#### Standard Machines
 * [Atomic Calculator](https://github.com/SonarSonic/Calculator/wiki/Atomic-Calculator)
 * [Dynamic Calculator](https://github.com/SonarSonic/Calculator/wiki/Dynamic-Calculator)
 * [Power Cube](https://github.com/SonarSonic/Calculator/wiki/Power-Cube)
@@ -17,7 +17,7 @@ Most machines can have item import/export automated. The colours of each GUI slo
 * [Basic & Advanced Greenhouse](https://github.com/SonarSonic/Calculator/wiki/Basic-&-Advanced-Greenhouse)
 * [Assimilators](https://github.com/SonarSonic/Calculator/wiki/Assimilators)
 
-####Advanced Machines
+#### Advanced Machines
 * [Advanced Power Cube](https://github.com/SonarSonic/Calculator/wiki/Advanced-Power-Cube)
 * [Algorithm Separator](https://github.com/SonarSonic/Calculator/wiki/Algorithm-Separator)
 * [Health Processor](https://github.com/SonarSonic/Calculator/wiki/Health-Processor)
@@ -26,7 +26,7 @@ Most machines can have item import/export automated. The colours of each GUI slo
 * [Carbon Dioxide Generator](https://github.com/SonarSonic/Calculator/wiki/Carbon-Dioxide-Generator)
 * [Teleporters](https://github.com/SonarSonic/Calculator/wiki/Teleporters)
 
-####Circuit Extraction Machines
+#### Circuit Extraction Machines
 * [Extraction Chamber](https://github.com/SonarSonic/Calculator/wiki/Extraction-Chamber)
 * [Precision Chamber](https://github.com/SonarSonic/Calculator/wiki/Precision-Chamber)
 * [Reassembly Chamber](https://github.com/SonarSonic/Calculator/wiki/Reassembly-Chamber)
@@ -36,7 +36,7 @@ Most machines can have item import/export automated. The colours of each GUI slo
 * [Storage Chamber](https://github.com/SonarSonic/Calculator/wiki/Storage-Chamber)
 * [Research Chamber](https://github.com/SonarSonic/Calculator/wiki/Research-Chamber)
 
-####Redstone Flux Tools
+#### Redstone Flux Tools
 * [Flux Point](https://github.com/SonarSonic/Calculator/wiki/Flux-Point)
 * [Flux Plug ](https://github.com/SonarSonic/Calculator/wiki/Flux-Plug)
 * [Flux Controller](https://github.com/SonarSonic/Calculator/wiki/Flux-Controller)
