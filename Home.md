@@ -10,7 +10,7 @@ Calculator introduces a brand new crafting mechanism adding Hand-Held Calculator
 You can suggest new ideas and see stuff that will be in new updates on my [Twitter Page](https://twitter.com/oelansdell)
 ***
 
-###Main
+### Main
 * [Home](https://github.com/SonarSonic/Calculator/wiki)
 * [FAQ](https://github.com/SonarSonic/Calculator/wiki/FAQ)
 * [Downloads](http://minecraft.curseforge.com/mc-mods/225104-calculator/files)
@@ -44,4 +44,4 @@ Feel free to use this in your Mod-Pack! Just let me know if you use the mod so I
 
 [Dmitry Smirnov (Russian)](https://www.youtube.com/watch?v=tAxIxD7Z918)
 ***
-###Wiki maintained by Ollie Lansdell (Sonar Sonic) and DrWhoCares
+### Wiki maintained by Ollie Lansdell (Sonar Sonic) and DrWhoCares
