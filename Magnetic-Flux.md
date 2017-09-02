@@ -1,5 +1,5 @@
 ![](http://i.imgur.com/iPF388E.png)
-##Usage
+## Usage
 -Magnetises Items within 16 blocks and places them into the inventory below it.
 
 -This can be used to automate growing seeds from AE2
