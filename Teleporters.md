@@ -1,6 +1,8 @@
+(Not implemented in 1.10.2+)
+
 ![](http://i.imgur.com/ZIepaqh.png)
 
-##Usage
+## Usage
 
 -Teleports players from one destination to another.
 
@@ -11,7 +13,7 @@
 -Doesn't require power to operate. 
 
 
-##GUI
+## GUI
 
 ![](http://i.imgur.com/L7FHvX3.png)
 
