@@ -1,7 +1,7 @@
 ## Standard Tools
 ![](http://i.imgur.com/0E1EhCy.png)
 
-###Types
+### Types
 **Reinforced Stone** (Level 1, Durability 250, Efficiency 5.0, Damage 1.5, Enchant 5)
 
 **Enriched Gold** (Level 3, Durability 1000, Efficiency 8.0, Damage 0.0, Enchant 20)
@@ -20,28 +20,28 @@
 
 **End** (Level 3, UNBREAKABLE, Efficiency 50.0, Damage 16.0, Enchant 30)
 
-###Wrench
+### Wrench
 ![](http://i.imgur.com/JHw3NAS.png)
 
 - **Right click:** allows you to change the side configuration of certain machines therefore changing the inventory slots which can be assessed.
 - **Shift Right Click:** allows you to drop Calculator blocks instantly
 - **Note:** the wrench has no durability.
 
-###Sickle
+### Sickle
 ![](http://i.imgur.com/th9IZXn.png)
 
 -When you right click on Pear/Diamond Leaves the Pears/Diamonds will drop.
 
 -Allows 1000 uses
 
-##Tool Models
-###Sword
+## Tool Models
+### Sword
 ![](http://i.imgur.com/lbVh60u.png)
-###Pickaxe
+### Pickaxe
 ![](http://i.imgur.com/TZiHVVo.png)
-###Axe
+### Axe
 ![](http://i.imgur.com/RriFq5v.png)
-###Shovel
+### Shovel
 ![](http://i.imgur.com/55LV10g.png)
-###Hoe
+### Hoe
 ![](http://i.imgur.com/vLJtGux.png)
