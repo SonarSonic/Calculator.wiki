@@ -1,5 +1,5 @@
 ![](http://i.imgur.com/ocqbZPk.png)
-##Power Cube
+## Power Cube
 - **Operation:** A machine used for charging [Calculators](https://github.com/SonarSonic/Calculator/wiki/Calculators) & [Modules](https://github.com/SonarSonic/Calculator/wiki/Modules) with RF. 
 Energy cannot be outputted via the sides, for this you require its successor the [Advanced Power Cube](Advanced Power Cube)
 - **Energy Storage:**  50000 RF
