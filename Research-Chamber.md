@@ -1,6 +1,6 @@
 ![](http://i.imgur.com/kZQpY9Q.png)
-###Usage
-#####CURRENTLY THIS IS DISABLED FROM (1.7.6) ONWARDS - SYSTEM NEEDS CHANGING
+### Usage
+##### CURRENTLY THIS IS DISABLED FROM (1.7.6) ONWARDS - SYSTEM NEEDS CHANGING
 
 Used for Researching Blocks/Items to discover new recipes
 
